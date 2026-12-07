@@ -6781,6 +6781,248 @@
 }
 ]
 },
+"96": {
+"id": 96,
+"name": "MUNDIAL - KIDS - CBJJE",
+"org": "cbjje",
+"first_day": 1796389200000,
+"city": "São Paulo",
+"state": "SP",
+"teams": [],
+"medals": [
+{
+"place": 1,
+"athlete": "Apollo Batista Cavalcante",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "masc",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Médio",
+"age": "Pré-Mirim",
+"belt": "Cinza"
+},
+{
+"place": 3,
+"athlete": "Davi Lucca Rodrigues Magalhães",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "masc",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Pluma",
+"age": "Mirim",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 2,
+"athlete": "Davi Miguel Mendes de Carvalho",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "masc",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Extra Pesadíssimo",
+"age": "Infantil A",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 3,
+"athlete": "Eduardo Samuel Cunha Furtunato Soliman",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "masc",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Extra Pesadíssimo 2",
+"age": "Infantil B",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 2,
+"athlete": "Ian Miguel Rittmeyer Silva",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "masc",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Médio",
+"age": "Infanto Juvenil A",
+"belt": "Branca"
+},
+{
+"place": 3,
+"athlete": "Victor Passos de Oliveira",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "masc",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Pesadíssimo",
+"age": "Infanto Juvenil A",
+"belt": "Branca"
+},
+{
+"place": 2,
+"athlete": "Rafael Lucena D'Oliveira",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "masc",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Super Pesado",
+"age": "Infanto Juvenil A",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 2,
+"athlete": "Pedro Pinto de Freitas Gois",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "masc",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Extra Pesadíssimo 3",
+"age": "Infanto Juvenil B",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 1,
+"athlete": "Helena Ferreira Gomes de Lima",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Pluma",
+"age": "Pré-Mirim",
+"belt": "Branca"
+},
+{
+"place": 2,
+"athlete": "Maelle do Prado Santos",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Pena",
+"age": "Pré-Mirim",
+"belt": "Branca"
+},
+{
+"place": 3,
+"athlete": "Geovanna Hadassa Rodrigues Magalhães",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Leve",
+"age": "Mirim",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 2,
+"athlete": "Manuella Camboim Gomes Montenegro",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Pesado",
+"age": "Infantil A",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 1,
+"athlete": "Manuela Pandarco Martins",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Pesado",
+"age": "Infantil A",
+"belt": "Branca"
+},
+{
+"place": 2,
+"athlete": "Maite Souza Almeida",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Pesadíssimo",
+"age": "Infantil A",
+"belt": "Branca"
+},
+{
+"place": 1,
+"athlete": "Rafaela Nunes Francischini Garrido",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Leve",
+"age": "Infantil B",
+"belt": "Branca"
+},
+{
+"place": 3,
+"athlete": "Isadora Dias de Oliveira",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Médio",
+"age": "Infantil B",
+"belt": "Branca"
+},
+{
+"place": 2,
+"athlete": "Isabel Pereira Oliveira",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Extra Pesadíssimo 2",
+"age": "Infantil B",
+"belt": "Branca"
+},
+{
+"place": 3,
+"athlete": "Beatriz Nunes Leal",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Extra Pesadíssimo",
+"age": "Infanto Juvenil A",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 3,
+"athlete": "Catarina Santana Valerio",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Meio Pesado",
+"age": "Infanto Juvenil B",
+"belt": "Verde"
+},
+{
+"place": 2,
+"athlete": "Maria Eduarda Takaki Mizukami",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Médio",
+"age": "Infanto Juvenil B",
+"belt": "Cinza, Amarela"
+},
+{
+"place": 2,
+"athlete": "Mariana Perico Preti",
+"team": "COHAB TEAM BRAZILIAN JJ",
+"gender": "fem",
+"gi_nogi": "gi",
+"absolute": false,
+"weight": "Meio Pesado",
+"age": "Infanto Juvenil B",
+"belt": "Cinza, Amarela"
+}
+]
+},
 "481": {
 "id": 481,
 "name": "Meu Combate",
