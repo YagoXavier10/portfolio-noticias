@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-08T21:48:59+00:00",
+  "updated_at": "2026-12-10T00:40:18+00:00",
   "source": "Google News",
   "topics": {
     "Inteligência Artificial": [
       {
-        "title": "Anthropic proíbe uso do Claude para criar novas formas de quebrar criptografia",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTV95aHdDbFZCUlMzUlI0ODhXWTI5OXh4X2JHZ2lneHAtZ1NSZm1TNlNES1VVOGNxWGQ4NW56Y0ZGLWZQcVZEWklHeFA4eElpbGZkYUROYUFUaVkxVkJjVUZyeTRnV2N3TUlIZG13aW4zUXNndmZFSUVSN25PeXJIVDhBLXc2akluX3pMYnZWYzdCNVlvQVJCX2VRMUdGeEJ0V3dTS3FiQk00QVBVbERCb0NLa1R0dEJ3WjJUUUV3?oc=5",
-        "source": "Exame",
-        "published": "2026-12-08T20:06:32+00:00"
-      },
-      {
-        "title": "Anthropic proíbe sua IA Claude de tentar quebrar criptografia",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFRxYkNOMUFKUW9fX01UNzN3S1pOR3Mxam1FdUUzZ0lMYkl0N1p5VkY4eEh5MWFySEVnNFJCRHBuOFEwNTM1QWFDSjRUQUl1NkZfSGMwWHl5aEVENW9pblVnZGdQekRJX09VSmplUTM1cm1VUjB0RThtMV9CTllCM2lEbUV0WHJFcG1jTnBKRm5Qc0hxTDFaXzZWcEhOY0EtSGNLYTV6Mm5Dc2VBQzRGcHItbWxiaFF0VkYw0gHKAUFVX3lxTE1CX1RRVVB2ZU1oclZzNjVIdjJITzVCSlFmZjZNQ25EcFBVRU9Kbk5HZ0o1b0JzSjNYQnh2Rk9jMmhHQVU5ZW1uX2E2N0tzWDMteGxTaUJiZVBJd1FPeEpWWVdfYVBscDNFd3AzLThhMW1GMjhja3Rma1VpQ2x2THYtUnVLSGtDZ3Zsb01aVGM5Mnh6RlNxNUlSajJKOFpWcXgwRGlzNk9nZUtDVmFGY2tsTnZDWmpHTGcyaWRCU2ZNOHc5dXNjQlRhSFE?oc=5",
+        "title": "OpenAI testa recurso para seu agente de IA Dots fazer chamadas telefônicas",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQTZXeWdaLUpQN09BNTVJMXBJYVlTbVJhZ2tlLTAyWHk5d1gyR29WTE9ZZXVkb3ZoUmJSSEJWeDM3TnFiVFBJbnRPSnZEYlFGbzhVLXFOOU1GU0tXX0lfVjZfQ1dNcV9SeEtWLUZjNzdYUXlERTNjQjYwcWVyaEV2MXI0Mm1IY1hja2hYZ3FsYkF6REZKdVZ5Z3RPR3RrWnZxQmRDVFRqeU9MWFlCbXdZa21haDVqdzczM1ZzbTFjd3JETlFmUUtISnJTYjfSAdsBQVVfeXFMUDNMSm9ESm9GR09qbGRpbmVjX3RSRjVmSlE1YkJIdFY4aFFjbU9SSGVlR3ZPUWJKVC13TFFiR3dURTFRN2J1cGJKbFljbVZxeGV5VlBXX2ZNNjhQNDMtdDhPdmZIZFZKYWJjNVd1UmdsNE81TEhyTXlMZ0I1bzAtdFlyNng2NjZ6aVlRbzQxOXpqdzQ5eF9UcmlHcVpqREJ0cWxJYmdKVEdITWxqVXBIb3hnVnRBQzg2X0M0M2h0TTZVSE9xbktiTGtYaTZCengyWU9WalF4cDE2SUc4?oc=5",
         "source": "Valor Econômico",
-        "published": "2026-12-08T19:52:24+00:00"
+        "published": "2026-12-09T23:18:09+00:00"
       },
       {
-        "title": "ChatGPT testa Agentes Patrocinados com 7 marcas no Brasil",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDZWVHcyeFNnVWpDdnJDUUJUa2EtdTN4TWZralZwalVJd1FucEFXWWdtc280amdpa0txakZCTWhtT2ZNaDlvUXdUT3pGTW9VUEFHbU4tVlZHdG0tZnF3YnIxdFVYV3lGdVFTTXptZW85QkFmQi1lR3lramRreVAzWWhGbkl6d2dRSmEzbExNWEZIejBXVlFvTXhRNzQ?oc=5",
-        "source": "Meio e Mensagem",
-        "published": "2026-12-08T19:11:00+00:00"
+        "title": "Quanta água o ChatGPT gasta? Um banho de 8 minutos pode equivaler a 30 milhões de consultas",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kQnVXdUtUVE1meXNXRjZPQ3Q2RFJSdU1BM0ctajAxNHpUS0pYWXNIRFJwWlhSTWNaVDJHMXVNLUQ2RTNPaGpSaGhZV0xJSWtONkFzbS1Kb3FNR25BaHlQeXNKUlREemxsSGJLOHFYenFKNUJIamRlYzU5UQ?oc=5",
+        "source": "Exame",
+        "published": "2026-12-09T22:02:48+00:00"
       },
       {
-        "title": "Motorista usa ChatGPT para atualizar documento do carro e burlar blitz, mas é preso",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGRHOVVKUG5XWEdRdkg3SlhIcFdMV3ZCWHlOMUdEbFJzRkdrOWYyVDhXQW5qMmloX1Q0b0txOGxvOEJGTDR6VXJfOGQwak5RSGM0UF93b084MDVuZUlYdXRTcHh2OHVoYWVCUGRZZkJkWl92blNDMzBPamJCZUF5aWZudGRrSGs2SEFtNmJuV2lpdEVXd1Eta1ViY2NCaXJYWm9VcDdFR1lTTEhSc0U1bDZn?oc=5",
-        "source": "JOTA Info",
-        "published": "2026-12-08T19:34:14+00:00"
+        "title": "Educar na era da inteligência artificial: estamos formando pessoas para pensar ou apenas para obter respostas?",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdndoODBUZUlScE1rTlQyMnFJWU9oU19WeVVLYlZRRkNDRVFyNDBGb1ZyR0s1M1BBVXVSR1NXNlNlTkN0ZVZrWXQzZzNucmdyc2hXQVJRa0U3aGxMaTZtSW1ZOW9oYlBHeXVqYllNeVRxYmc3czhrUzgyUTRFOE56NEphcm1FWTJyWVNnYTZzN0FHc05aaDNza3lGYzVscDFFUWQ1QjllY3dfWWJncEwtYUw1T2Q4ZXFvZ3d6a2ZNTjZjbmVELUlDLTA1d0NZUTBIQUkxTTh3?oc=5",
+        "source": "Jornal da USP",
+        "published": "2026-12-09T22:14:00+00:00"
       },
       {
-        "title": "Anunciantes iniciam testes com agentes de IA no ChatGPT",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnkwTF81R0Ytcmg5R290TkdBQVBtdFlBeTRKbGw1T2thYll3ZnkyV1I5WDBmbllSOUhTeTNnWG55Ykx6Q2Q0RXpUNlNjR0Ziajhrb0NQLVZZd1JZbDlwSDI0RGZDVUV2dWhIZTR2WjFPWVhLZm9pc1FXZUYwc19sQmR3VFJIQVpTSk9COXl3Y1VJdw?oc=5",
-        "source": "Propmark",
-        "published": "2026-12-08T17:18:00+00:00"
+        "title": "ChatGPT é acusado de conivência com ataque em massa e OpenAI enfrenta processo",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSy1GVFF5ZFF0REZycFFSM184NDl3TGRTbi1mRGxOV0xQUE5UMXdIZVItSUJYckxYbkdPLWptcXZMWDdySmc1YWN6dGd3Vi1PVUZHaHpvcE5rU2NmUmQtWHV2eDdwaWtvTjlIMXJwMWFiMFNTNkY2VDlfelVadmxiZWplN1oxR3ZzRUpMNHRR0gGTAUFVX3lxTE5TbTI0ZzRWd25PNnIxQ1R1WFdwNDdtWXhfRkxTWFMzSHRVVXNteUw3QVFtVzNWbVZpV29GclNnT2NFaDhFVTN1RS0tU0xWNFcwZVdPVnQtNmVESzNPU2pGVW5xUEZ1S1BSR0hEQWcwcWpONUR0ZlU2Mm1WSHUxQ3VaZF9PbUhEbGtDQ2VGNjhmWE9Cbw?oc=5",
+        "source": "InfoMoney",
+        "published": "2026-12-09T20:00:00+00:00"
       },
       {
-        "title": "Renata Abreu debate o papel da inteligência artificial para melhorar a vida dos brasileiros",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2NZUUk2VDExQWhMdWJZc1VUeUNOYkp2TWdJZE5zZkZjVk9lbnRaSmFEUFdUTnZUcFdrNGNrcHJva2gtdDBzR2QwVXlEQkhoal9LNWlKODdPemE3ZFJpSHRDcm9MU0p2djB5ZjAwRUtZOUZvUVhRTkI0OXJrbDRPQTFJU0xNbGE3S1VZUVBWaXJIRFFRSk5yRXBGZjVzbW8yR2dzbkxLblJ6cUdMSC1GQTBqbHd2UQ?oc=5",
-        "source": "www.podemos.org.br",
-        "published": "2026-12-08T17:47:05+00:00"
+        "title": "Ensino de inteligência artificial na educação básica avança na CCT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa3J6U1V5cmNJREJwT2FSOEwxNUtycHFCdHlRczBTQ2Nra1NYNG5rV3N3MlRGQjdOdDJoRzNpbWNDTEZVY0s5OTQxYllhOXJ3ZEhHWWUweEhmTGNnQjVJZ1hqR3N1emxzU1RHM08wRnUyM2N6TmFzQ2pRNl9vdzFiWXJfMmh1Nnc0bGdTODc3WG5DT3UyV2FkZFJTUlVJU1dEZTVmanZLbGJEQzh2MEZVOXh6aTlPc3pVX3JKVVh3?oc=5",
+        "source": "Senado Federal",
+        "published": "2026-12-09T16:05:00+00:00"
+      },
+      {
+        "title": "ChatGPT testa anúncios com chatbots de marcas no Brasil",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT1cwSGo3MjktWTNHc1JNWGM0bkk0a3NYUVBMcXVCZHBtemg4bzBKNHJlVUlVT1lJd1U1MnhfQ19Yc3R3SjNJMTRNUGw5SUV4UnI1cXkyQVlxVlZjVVF4RUQ5TDE2aURERTJWUDY5UG1pazh3TkJKd2VBbk8xU2xUaGc2d0JYRDUtNmlFMXNMeDNkTlJzbVVfYVVjSXZ1d25Fa2JhbW1GT18?oc=5",
+        "source": "Canaltech",
+        "published": "2026-12-09T21:01:00+00:00"
       }
     ],
     "Ciência de Dados": [
@@ -48,224 +48,224 @@
         "published": "2026-12-08T13:55:00+00:00"
       },
       {
-        "title": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1A5UTU3NlU1dHJYMzV6bWlqQWltbnc2dkNkMDNJWG9rcFpwNEhQanQwQ011bG4tN1JxSlJ5bUktTXZjZnJtdHlIaEh2andpSUhiSHZMbzdsSmNvZVZNOVNqUE11alZEaXZZRUZlVVhQQ2U2dUd2emZwREFOdGZwMk02UTkyVnRUODhFbGw2X3UtSmh6bnZDb0ROTndlU3JfQVg2NGtZMkF0QkQyRHF6eVFtaXB6RUM2bVM3aA?oc=5",
-        "source": "Agência Brasil",
-        "published": "2026-12-08T16:52:00+00:00"
+        "title": "UniSenai MT lança dois novos cursos de graduação em Cuiabá para 2027",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUTdka2l4R3JJV2JTSGVGMW5hUERaRDhyY1R6SWxhb3VRWHl6aVl1M1FPSzVoR2x3QVdDSHNGMDNyMzAtX3Z4SVBMaTBmcTNORlplRGsyT3pQdGRxakl3THhKLUZ3X2NNS2ZSNmZYOUhtTEZqZGxrbExocGRtT0NUN0kzNEthT0tCVGVuNXNhT0RscWg0M0lDLTV3?oc=5",
+        "source": "PNBONLINE",
+        "published": "2026-12-09T19:00:00+00:00"
       },
       {
-        "title": "Empresas investem em análise de dados para detectar desperdícios e fraudes na saúde | SEGS Portal...",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekdod3hoSktLMlg1VmJIZWowUUQ1U0ctdnJVcG9vbEw2bnZEdlFacmNkaEZpX3JxWFhNdmtncGFZUUpqVUlpczRhdnZxSUo0eHZ3bFF2Q0N0aTJqam96SlloVG9hR2NXdFdmT3VpV2RaNG8ySEdtUE52S0dpbjNrZG5OemFHb2xnREkxMGREaVNxcVdnM0tjTE1MLTBoUTZaYnhvcHRqZlQ5SFJtc0xTdmcwNVZuZ2h3akptLUFONNIBxAFBVV95cUxOdUdTcDg4Vk1rbFJnU0JRYUt1ZEU0MjJqS0pDazZkSXZvX1R2c2VMZWNHYmNnZ1YyM3gxeVl6LXRBNk9uTjA5UjlnYlFINmN5LUp5aGdUUHlDT1dub2VUQXI4UlZrS1JTcnBMTlZEc0pmS1VGMHRYXzloVHg5Z2YxR3lCb1g2QUdHT2NsTjgzeXNLOHJ6ZmRnTDhBVGdjRzBRWlVUc3EwZXNLNXVzUFBFb2VIUTRpWkxKdGRvaWphWUdoTXdS?oc=5",
-        "source": "SEGS Portal Nacional",
-        "published": "2026-12-08T17:58:12+00:00"
+        "title": "Sisu 2027: vagas em tecnologias terão cursos de IA? Veja o que já se sabe",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWZ3OVhmZXltVFlldlJQM1NkV2U2N3JyWmhCcHhqTzcyUGFvLWhIaVl0bFd4RjgzMVMyUVFUZmExNTNUNFRtcnNoUWxHaDItY2NQcnVfUEExdVlYX3E5VWJ5UTZDcU9BNVpPd3BEeDd0NVEtX3daZnNqM3JaNlozX2kwc3UxUS1aTm1iWDVOVm5HQ0QzRW5N?oc=5",
+        "source": "Blog do Vestibular",
+        "published": "2026-12-09T11:15:16+00:00"
       },
       {
-        "title": "Empresas aceleram transformação digital para ganhar ainda mais produtividade e competitividade em 2027",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTGpGTDNwaXEtWGRDMGphXy1TdXZ6SjNMdmxhSjhjQjJubEwyd1BnMF9JbnB3dEF3NWcxYzRDVHE3VWZZcGNub3JXRURoR2pILXFMUnFMWTYwY3hTcEtTbEpZejNtNS1kZkw2VW5zbC1KeGpFM3d2YmJVVUwzcExXYTJGRHZDZE4wbGlkMWh6eGZod2FZRy1OODdrcVRWYndiRC1qYjFCb1VqTVZQUkh6ajJ4N09wWDVEbFRGUVRjcFJ6RTh1NHM5NEdmSGQ4S3lxT0xrbkU3RWRvaWVUaGNQSFpuQXpxd0lIQ2NJQnVERWxwR1RWRllFWWZnU2xkWnNveHl5dU1DWdIBlgJBVV95cUxPNjQ1bDRCS29NMkwyWFJKS2ZRMGM4eDdZSGk3cktNdzlzd0pLSW9ZODZQWDJ2em9vUzVvWExUZHp0eUc2aGZLeTJBUGdERnJMS3E1UXEydXVwN3IyWm1WczBJRWw1RmhOc3k1dmc4UWl6OFlvQndROFlOVHY4SE9CYWQwQmpnNGs4QzlBT0toc0x1RmxDbWZ3QV9pN254dHF3RGNKamlCWVBVa2xXUi1CUWVhUzdGYUpFV2dLdGpfYzlfbzhKZzVJQ2c1YV84R1h3WVVlRWR2a1lLMEhGM3BpUnFiU1FCQmszbWZVV2o5NndNRWFUZ3UtZ2JnQWcwQkRMUk1VOXpZUmFYZXZXYk9qaUd3NzNadw?oc=5",
-        "source": "Valor Econômico",
-        "published": "2026-12-08T19:40:45+00:00"
+        "title": "TCE-RO seleciona chefe estratégico com salário acima de R$ 12 mil",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYjQ2aUY2UzBjUDVMZXlzV1VmTTNyZFZOZWlWaDFZWWliM0dDRlFmZzBBX2N3Y1YydUk3T0cwMnJFOGVGRVgwUDB3aDRWblhLUVJsNXJIektoZWplQnAwLXRsNHRvZlctYktIQWdmZl92SzJOSy1sT1IzOGpuMk43czBLa21oNlhKcUw1cTdvT3RudjVaaU5LYkU0NklrQlpHeGtvb19rbk5SVHQyOG9VTDFPUkx3dw?oc=5",
+        "source": "Tudo Rondônia",
+        "published": "2026-12-09T20:41:00+00:00"
       },
       {
-        "title": "UniSenai MT lança dois novos cursos de graduação para 2027",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGJVMGNLMFViVjE1WGRoelhnckZuNzlaWC05ZWJDU0JVTUxmckg5cmp0akppMDFRbnpzbTJlX09UYjZPd2ZoZmxzYXpnelhVVDV6NTNZcFZqRzgtVUZseE9SYlJOUThvNjlhV240ajRsVW1jUDdOOWRESjNZbDZMOWFQcGd2bnFXSlR5X3hwNGxDTElrcnh0NDBPNWk1NEZkWVdWWnRaTDFaVUdBSUgyc1NhOGhsM1RhUmc?oc=5",
-        "source": "MT Econômico",
-        "published": "2026-12-08T19:57:45+00:00"
+        "title": "Quais competências podem valorizar seu salário em 2027",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGw3S010amFMa1BjcEstMjNZVnVDT1FDV1JsVVdNSklWeG00dmMtWDRFWmpocXluOXVlOURMbHdTSmFwb0lReFU0VTYzMEIxeXpOVy1sWS1BYW96QVBzMmtZUGdNQWdmeHBqVkw1ZVowakE4NHlzWnhzRWJmdWJfak5MX0phYWo5N3o5NkhjbFRmVk5nUVJ1cFBnbFNCcjNhTkVVd280Qjhhdw?oc=5",
+        "source": "NSC Total",
+        "published": "2026-12-09T13:46:48+00:00"
       },
       {
-        "title": "Aluno do Insper volta do programa de verão da Universidade de Illinois ainda mais fascinado por ciência de dados",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV3h3RFZ3LWNOZGI0LTRpU1BUY3c1NmxCTFJyYTJnX2trNkQ5Vm45SDIxbURNTC04MzRaLTA5T0R1M09oMWxqSGw3eDVFZlZVUmNQMUNnQU83SmhFWXVfQnZ3NGMwZWpOc0FhQms5RWppdndLaUN0QVhLNlJsWnd6eHhoTlpROHZ0S0lyXzNjN3JvSFNfbGpES2c2Z3hxaHBiOE1lalpBZDlFVUZmUXFKbFRmVEZjaERDNU9jczlTY0RqRnpWakdVbzNiOWNqQl9pNVA4MFBVZTRtbjdZU1JYbW9zNmF6VzVpNXVRNm5CV2cwdWp3?oc=5",
-        "source": "Insper",
-        "published": "2026-12-07T20:06:00+00:00"
+        "title": "Google DeepMind financia bolsa para desenvolver ferramentas de IA para a pesquisa sobre o câncer",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUZvLVNETHgxWEZEX3JOYXdKbmxkTm53Rl9NYjhHRzZBNFl6SVpOVE9aT1hSM3pBSDVfVXlWeV96eWpycm5iZDZfNmRSZzFKUWI0TXhsaFF1TlVwSDM0UDdIZklJRGV2cU5KZzVwbk9qd3dUMTlFWGc1WmswRkR6d2djUTRKbXp1ZFg1M2lxRWVWRlkwdmlIWTB1VQ?oc=5",
+        "source": "Unite.AI",
+        "published": "2026-12-09T17:26:01+00:00"
       }
     ],
     "Corinthians": [
       {
-        "title": "Corinthians tem pressa para vender André ao Napoli e quer que jogador abra mão de milhões",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUUpQRnhHcVFURXZsbFdGMWZzc0VMN0ZXNTRUTURINlYxdzBmaUw3d1QxV1lsbUUyOGhNMUFST1VPUUlqTW1yMU14MDVtcy1lZ0RPTlRpc3k5RmZGcGVTdHk5WWR3NjhHTDg0RlpjMFFhamtCSGU4T3A5QWd1c2tISW54Umd6UjJTaGVXUDU0QWFZVFY2MXdNckMwQVRtUHYzeFRQQy1vY1J4dXRwbnNWX0x1Wmc1RDM3SFc3NHFzWmo5VzhFOXQzR2ppd1hqeXB0XzVQT3djSXNBVkFERjRkRXNhM2cyVTdIcVpZbUF5TEpMUlnSAYICQVVfeXFMT1JlcUdNVWVZc054NHRUcHhyX0ltTUhsTnNQTzRVWU16Tno2VXRjVDdJUVBBWk9MUTg5ZndiMkJEQWhkZ2Fqa1JFSENnd1BqY2hMSnBScEhsSXA0OUpBOGV1MTdpd053LTdFSVNONUVKdW01NVNhazRvRWNrRzlPSGs3Y0wzSlo5RUNsUHIwcmQwa3hRdEF2WVNKcTNGcTVIdktZSTR4MXN2NE9ZdVZEYUJRQzA3dS0zb2JNTDhyNjdsdjluTGNhdXVDRkx4cEJhdlUzVWllNnk1cFRBM2xydTV3QkhUd29YNHJLMHR4Z2JVZHphSHhfVVljbmduc04xVXhR?oc=5",
-        "source": "ge",
-        "published": "2026-12-08T18:50:04+00:00"
-      },
-      {
-        "title": "Seedorf aceita 'barca' no Corinthians, mas pede manutenção de trio para 2027; Bidon entra na mira da Europa",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZHREbi0xS055WEx5bnZmLTY4NUlYai04MlZRbHg1U0tqNnljYmJ4cE5yUnZNZzRYWkpieXBtN1IwUGxxeE5ZMVpZRlBLdng4NjEtZFljZ1JZbXdkQUVzcE55amN1V3VwVWxZTWVBQ2xZbHB0dWZmU1RMbGdRYnkxS2RmVmVDQ1BsbEUwa29EMmdfR3Vwb3BxR3BFTXpDMjltNUVlZUZxNG1zQzlJeXo1NUhaNWVpclR5eFRIM1NoSTNPRllCam5wMXlpTlJlbFZMQWpaM0RXRUY4MWdzd3NMdnAzdWNNY3gzam9iaF8zMA?oc=5",
+        "title": "Justiça concede liminar e dá 48h para Corinthians rescindir contrato de André",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkVJdGttVkduTTBQYU1kMFgzSWE2eHNQOXRJeDdudkFPRnNLZkxETDVhT2dSdmxOSXFoUFdWQm5XOWlwNTM4Q05rMVd2NXdPd0lJMmplZGVGWkU2a0E3dmNlRHYzY0dpbXpVWWE3SU9tcmU4bE4yb2hHbkhEcDJmMXVETV92aUV2a0NXcThGUlkxUFRMTmdtNHlMRm1hTFZNMVJRSkJNckI3dlpMeEdFam1saUZONHZGd21CS2JB?oc=5",
         "source": "ESPN Brasil",
-        "published": "2026-12-08T15:24:00+00:00"
+        "published": "2026-12-10T00:18:53+00:00"
       },
       {
-        "title": "Corinthians resolve pendências e encaminha venda de André para o Napoli",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd3ZEaXJ1c1RsNlNaVm8wbUxJZGg0MGNXZEluUWpIN21JcER2Vng2QzdsVWRlZ1BCSS1aSjZyRmJiSkVWVEpDQmx2RUpqMTZHVzdDa0ZqRFVPWk1wZWxvWlVQeEZWeE94U0tyRVhTUl9iSDdwY2s1ZHVKOF9vYzNVTE82UC1KbzlWQzQxeDVfMVlzY2d3VW9SN1lyc0ZHTDcyZ21rY3FNdV9ybC01N3FidXRlYk5ISzQ2UjNmeFVpUlBncjN1QmptZE1UZ0k3Rjk3eFlLQTA4Q2RvZWc?oc=5",
+        "title": "Corinthians avança com Ticketmaster e espera R$ 30 mi já na próxima semana",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSU4yZnpUNXRaMWxJTU1iMnJxMjBHMnhFRng5Tm9seEkwZF9sSWc2U2hMRkVhSnM2RUlvUzZ5OGVlVFh1d2c1ODlKanRqWDlSWGVMR29EVVFLTWJhQVkxZTJITnp4cURUOUZlX3EwaXBoQy1SdVB4LUNGMURHWF9LVFF2U0plRFlqd21RbWV3NDIyR09VSGVSQmdneGxLZWZWbFgweG5B?oc=5",
         "source": "UOL",
-        "published": "2026-12-08T16:31:15+00:00"
+        "published": "2026-12-09T23:12:20+00:00"
       },
       {
-        "title": "Corinthians deve quitar transfer bans até segunda (14), diz Ulisses Costa",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzc5V2M4MUZmZmpJQW1MTWw2X3hueXNFZkZUS2pycVlSNVRlVC1KaE1XM3BLajhabnMwMVdNUWVST1BEQWFaZzg2ZTFoREI2STdSZjZBS0dlWEZ6TmRrSzVZM3owclRxeXEwME1Hci02azhLXzEtb1RSWFF0d3h5eXZoNEUyMnFXVF9pT2VKRWNaQlJTeDJMS29ubEtBWGpQb0tHUHhTbzVYOUpzaWVQMTNOaGxmSkZoN0Y0UTBpRC1XSXhjcTZ1ZA?oc=5",
-        "source": "Band",
-        "published": "2026-12-08T18:20:18+00:00"
+        "title": "André vai à Justiça e formaliza pedido de rescisão de contrato com o Corinthians",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV0pmN1o1b3p3T0NPQllQVzBLQThWMWVXMFlobGNYR0lJTXVwSU9qVk1aOVhPRTJGbXl5UGQ0WXlNb3dzcXJmcVFEOXBMTi1BTmRwdEowRzdqdlZYRWNpbFJVSGx5TmluTlZKMEtLNmZKQndZYm1KdXFnYzRhcmRVLW5vdG1SdGVEeFVUVUJSVFZiQUZPZE1tSFRRRkF4Rk1NRV9lbVVGYzRMUHdGUlhnR19JU2g3TXpoVDFCUG52amRhMUdGblAwdFpXbmkwU2Q4WC1McnNxdFhmVVVXSmVqcUdDdHd4NzTSAfYBQVVfeXFMTlB4MG5zcWtjS1FUNVZlYWNxay1vMzN4ZkJyZnJ4Mkw4QTNuampJcVBrZ3pkOFNTbktuOFVRblpEWGEzX1VQY1pwZHQyVE1DaEJ0YWRiY2tUUjFOZExua2s3ekt0ZEtaaGVRY2VvN2p5NW8wczh0anF3UDY0RVl6aGY4cE95b3NVVUhxZExLSE9UanRmNUNieEhQUk91WERPMDlwM0d4Nng1ckViRnd4S04yWVBwZm1oanVxaEwtb1BCalB2OUtRUHZVMGdOU1RhZVNyN2FSRGR1Z1YwNnNGTGptRVFnVGhLclpNaE9wYW44TDM2eGFB?oc=5",
+        "source": "ge",
+        "published": "2026-12-09T15:18:40+00:00"
       },
       {
-        "title": "Vasco abre negociação para contratar Kaio César, atacante do Corinthians",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFY4MFViSzl0VUVSREZ2SThHeDJsQWkzQWhseXdnWVl6WnNiVXhwX0Nmd3dlbHhqdFFfclVjT25Cd2NxandobUtHZFc0aXNUMG1WWmhuV2pCSDZnd2pDWjU4eG1zVGJZT0dZSGtXT0Q1MWVmSFd4cWZwWkc2bXYxUmotN2huc3pEYmhZSHA5MXd0X1JHeXlqNlJMaktjQzAwZjlrOUhVa3g0c2VGWUZMaGhQV2JQZXVvQTdXOXhkNVhac29ub2ozRG9n?oc=5",
+        "title": "Corinthians segue na liderança do Ranking Nacional de Clubes do Futebol Feminino em 2027",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWFVHN1dTV2hJY0tFdUZJZWtuWVAyUWNTbGxiQnNBT1BXdGJuSWotREd4eFdIbmwxeUhKVU9YbW5UaG54elRwZThFb2R0aWtLZS1EbVhfNkZHZzZVU1FJY19ESndWaFFFZm96ZGtNeGNUMkRFRERERWlYU01FTVVBdUVhdkxwM2tFLWZjNW40ZXlyYnJ6LVpUWmRUOWxJOHlVbXZETWFPTzlBQzQ5YXlzTzFEc2V6UTB6cnRLQk1scTd6NzBKSlJj?oc=5",
+        "source": "Corinthians | Site Oficial",
+        "published": "2026-12-09T19:37:00+00:00"
+      },
+      {
+        "title": "Corinthians tem concorrência para renovar com Fabrizio Angileri",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjdsNnB3UVpZZkhiNTI5dTBtUlZlRG1xcnJYTHE4a0FKYmhmRGxWZVpaQXE2NWhFZ0piWTlYNW5DM2pxcTZRQUtOUTgxdjRYSzRpRHdORk5wMnlRYVc0RzZkTUU4cWlMV3dHZDlKenk4UjNQTVhITDlldnpKc3kzZU1NeVZKRlBiTmdTVEIxTHBzb0VEcFRvcXZxNWZKeWdlSHZxNmZjYXdMN3NfMUhBdlY2Y3ZheVhUUFNQV0QtSQ?oc=5",
         "source": "CNN Brasil",
-        "published": "2026-12-08T17:17:11+00:00"
+        "published": "2026-12-09T11:42:18+00:00"
       },
       {
-        "title": "Corinthians projeta superavit de R$ 2 milhões em 2027",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlVtVTdDY1NSTXNWTGVuSVBzcmh0UUc3akFKRHdTZ011ckdxalZhdGkzYXA1RVJHODVVb0ZJVWNqM1VMT0UyYVpvR0dEUi1LaW0xX1ZnOUNVWkxWSl9jRWdKZXBQeVdmNk9vdkh2MTlaWi1OckhsQllXRGpvZE1iZzYtdWhWZlE0YUk3bjEtSVVQMXFqTWFSX1hCZDZldw?oc=5",
-        "source": "Poder360",
-        "published": "2026-12-08T10:34:04+00:00"
+        "title": "Corinthians perde posto de time brasileiro com mais transfer bans na Fifa",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4UE5oTko3ei1RSTZrZXpJSHZxLVBROUhCOHllV2tzZ2FiVF9kWjRyZU1QNnA0OVVZMjdDZzdyX0xua1pPOEpFN3Nma1V6eDJ5Wk52UHhiODMwZFRlcFNBbnNPOWF5U09NUTZubXRub2M1LXUxc3Zyd2FxTHlGYTg?oc=5",
+        "source": "tmc.com.br",
+        "published": "2026-12-09T21:37:46+00:00"
       }
     ],
     "Motores": [
       {
-        "title": "Os Pilotos Mais Bem Pagos da Fórmula 1 em 2026",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSE4zWDJkQ0dqNmdyc3BjbHFCSUtjZEJoRGRBV3diTDRkOTJBTjh1RjJvRXJVVTFZZEZRbG12dzBaamtGclFiVVhVMms5cVRYcmRDQktBYjNQZ0ZqMVFVUER6T2JxWkFaN0k2LTZkWEhjQWo5ZDRkQk9TclVDS2hPODhVVUd5ZkZoaC1yZmVwdlpJZ25EZXB6QzQwM3VxMlhNM2Zpeg?oc=5",
-        "source": "Forbes Brasil",
-        "published": "2026-12-08T20:03:46+00:00"
+        "title": "Mercedes-Benz exportou 400 mil motores produzidos no Brasil",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTAxN1B1REJ1NHNOYXY1WEU3MG1Qdzc4U0RBV0FLUF9ETGc4b3VFU3VybUpOcTdOamd3dXNyWjNSTmtLVkx5T2poWkR4NmNDM3NJRHFiTDhlZkZxQ1RFNno5T1RoWFR1VUhLcEtJaFZfalBMdDNqS2dXMFkzWDNmYmRhLXdYbTJ5Ql81SnJKUGRGX1k2QTd2bnBHN0poVzVPMHZDMGdMZzhrUQ?oc=5",
+        "source": "Automotive Business",
+        "published": "2026-12-09T21:13:07+00:00"
       },
       {
-        "title": "Fãs vão votar no Momento do Ano do automobilismo apresentado pelo Bahrain International Circuit",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWkc2RlU4U21aZVhzMGVCU3dEMzBFT0N6ZkJBRzlybGo0TE5Id0ZNZUxubkNkODNkNmRaWVpHU05PR1g5akdodWdodmNpN2ZWMGQ1REVweVpXbEZOUUxOWmpaOHVjTTQxQzZaTzFkWHA4dk1oWS14cEMtTmVReDhWalBQSGx3Z3V4dW5wVGJfQ1NmUnlkWVNLdFV6LXNaYjdhRlBjYU1MTGdXV1pWanYtc1JHell2N3A1bVBCZkdhZkNwSjB6dkdwMXVzczI1YWZ1dW9YTjlDcGpaUWxqekJjWE9naXI1Qmg4enhnbw?oc=5",
-        "source": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
-        "published": "2026-12-08T15:01:12+00:00"
+        "title": "Fed aquece os motores",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fa1d5UEJJUm8yVVZGVnVmR2xBVG55V3FnQ3ROVkxGWDFPeTJSdjc2NmVXODNUUVRSR3hFelJsVmxjdFVpMVZlZXhJVGp4eHZvdG9HUFVucjNISjc4NkRFZlFTVjJWX0UtenFULXhWUWRZTTBJd2xJ?oc=5",
+        "source": "TradingView",
+        "published": "2026-12-09T22:01:07+00:00"
       },
       {
-        "title": "Filha de bicampeão mundial da Fórmula 1 correrá pela McLaren na F1 Academy",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOczJ1Zk55SGRSLUZxaHNfZldYVnNBMEJuMGVDZFNGNTBHZmQ2ZnVNaFNSWUVkcUctMWxvZDEwMmhFMWI3N1VEZjhBYnRoOUV5SUVEMTJBelhjZHQ1YUJKNWVGQkpNbEJqNU4wMDMya2YxVTd5a0FZZWpUaUpyZGd6QlF6RW85bkIySVFwaVVQdjduQzJaWFl4RHYwcTVoR3pMRjYyd3V0S1RIbU5PMm10UUpoc2FoZFJhUFFXMHU4cWpYSlo4R3c?oc=5",
-        "source": "CNN Brasil",
-        "published": "2026-12-08T12:35:25+00:00"
+        "title": "Quais foram os pilotos mais bem pagos da Fórmula 1 em 2026; campeão Antonelli ficou fora do Top 5",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLWNuVEVMTkM1Y05Ibm93U0tUeEx4RkdiVFcwdkktdG9LYWY3WkFuVk5sSjdaaHV2UHpUcWlsbUJRM2puV0xmREZrNC1uMDN2VmlILTVveGVibU5aak1KM1hFMGktR2FReEwxVWRJNDlxV2ZteThZZERrb21QV0liNEttTDBCeFV5WlUyRXJDY0E5TTQzX0VDNEhjSFdiX3k4U0dkTzIzeXotLW50UUZ2NGNQcVMtbUMyajM0eUNMczZEUGozeDNSS0t3Vy1BRXZocDBUblFlaHlwOWx0dk1IWkJDU3M1a29DS01CUmdGLUN3V2l5dFZEMdIBhwJBVV95cUxNTUR3dWtkRU42VDNRXzdjVUxrRkNuS0ZISTNHSldkRmYwdXRuelV5YjY2SmRyU2ZkdDNudnB4ZVZTdXVqMUpPcDhIQ20zTlBlUy11Y0tqZ243RVB5QktGZWJseEw0Zk81MGlmQ0NLSmdnaGFjZmZCQXY2MlZ5dHU0YjFmQVpDOW0tbmJFRC1qNzFmemVTZGVram5yTE9pWEdvS1l5WW1HLTJ4V2tNX1dhNFNDb1k1S0s0Z3JWcEVucW5Xa3llajhQa2MwemxIbnVHYm9qMkVJOUhZOHo2cDlCeVBWZEFqUkNxOS1ta0VzSUlxOWtadFdpOXBhbElXc1B5OVdBVGJQQQ?oc=5",
+        "source": "O GLOBO",
+        "published": "2026-12-09T07:05:51+00:00"
       },
       {
-        "title": "F1 The Show: Fórmula 1 anuncia evento de lançamento dos carros de 2027 em Milão",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGx1dkoyUUxxRnRWT2p3S1paSWpNZ0h0OHJkQzV5ZlFZakJtTGdKQ0FVQlFDLUJRam1ndW1VcXoyNUVseXlIQlF6N05Tdno5LVM4SU5zRDQ0dnhuSTg0U3R5QjdNcDlEdG44aU94cW9sdGRfNllfV1FudGY3dFdiUDJQd1pDUHVOTGhQcmNhQ3R5QWFHNktzbm1GbmNXQTBOOHg2YW1Rellhb2JxSU1oY2ozVFpYV1hkUXc?oc=5",
-        "source": "Boletim do Paddock",
-        "published": "2026-12-08T16:44:35+00:00"
+        "title": "Controle USB-C GameSir G8 SE é lançado com motores de vibração por US$ 49,99",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2xtZkxoWklpUFJHVVY0VEdZWGtqdTY2OGVONnluVzJmNEhrQXVLQ09XU2NRT1BGVkNsLUhYbW5qYi1YaklEN01LVFdXTnpLazRrZVJ6U0l0RjdVZTBIaG1xUkVRQWZDaDhfQW5lQVFPS18tOVRQRnBVUHp2WlBoS1lFR0xVNGw0NUVscmliTEo5TEk5bUxlbVZWaXdNekNIZGFib3Y1NHRORFlSWXNadzhkN0R2MHhIcUtzOGxn?oc=5",
+        "source": "Notebookcheck.info",
+        "published": "2026-12-09T12:17:00+00:00"
       },
       {
-        "title": "Legado: Filha de bicampeão mundial da Fórmula 1 vai correr pela McLaren na F1 Academy",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGN4N3RUY192bkdoN1ZaTlViYjlfU2VKSklyQUhUci1fNmk0MjRUam56ZVVsNHNyYVhONEN4Qk41TzhkWEpWazV5dkpwRENjVVVMR3pIT21RYXp5Ti1rLW1MbjZoMTFJTkJuQmlTaTU3V0Jwcnc1ZXYxenJ1WUVVRzZsdjB2SFN1Yms2MUd1RWx2djVDN0RIMC1FTzNQemRTblQxYUhZZFRMR01YS1BnM1NkdnlGbTlpa3Nva3F6UVJkdw?oc=5",
-        "source": "LANCE!",
-        "published": "2026-12-08T17:41:10+00:00"
+        "title": "Fórmula 1 – Horários dos treinos e corridas em 2027",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDZ4MTdlQlBxNFN2VEttM21CdDlyTXRQMzJJUEZoU0J6cDFmVWs1Rmdnd2JWS0dIOC1fU1lia2toOG1rY29SU1B3S2hQeW1wZW5sYTZKWS1TTjkwSlZsSmV0eU12NnNRODd6cHZwUDZqTXFEc0lSQXV6a3hGbWx6LVhuaVVuLUE?oc=5",
+        "source": "Autoracing",
+        "published": "2026-12-09T16:20:00+00:00"
       },
       {
-        "title": "Felipe Drugovich acelera o sonho da Fórmula 1: a vez do talento braseiro de Maringá pode estar mais perto do que se imagina",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMjFnYnNRTzViWXpWYnB2ZnZjMjBVTVNlQ1B1TVF1S29GTjFsNUROeEpvZEl4eWFnVlpBXzhieURQektadHhzTEtBaHdlblV3X1dBV01fY1dZT19neHA3azdYQnVXVUlhVGZMQWNjVjRrNlFlWG9iNUc2cFVpVTBobXhnN0FsSlVkREMzMmhYN1FXWlVtRXVDZ2tqMzBSNGFvVlBkWk92dlpRRF9nT1BUeTJ1QXU2M1ZKdkJvdVR0RGVyZjhjdjBVNDdMSHNDNVdE?oc=5",
-        "source": "Gazeta do Paraná",
-        "published": "2026-12-08T20:44:05+00:00"
+        "title": "Forbes divulga os pilotos mais bem pagos da Fórmula 1 em 2026, veja a lista",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGVXSTE4WldMT3R6S3hLOGIwaGRJM2RFM1pMamNPZXM2VEFCSGdOaXVRbjNJR3JzdG9RcFh3UG82THJKaGtKakIxeEFSM0xDTi15TnVYTnNWcmswenNjTEllZ0Q4dXhzalVhdkdnUUR3b0xZdGdxWE05dkFVeVBWX2I4MkltVFN0UVZCUkUwZEtESTdEeW1QSnNOek8zT0c2?oc=5",
+        "source": "OCP News",
+        "published": "2026-12-09T22:26:44+00:00"
       }
     ],
     "Tecnologia": [
       {
-        "title": "Cajamar conquista nota A em governança de tecnologia da informação – Notícias",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2RuSG9iMEktaElIeVFSNml6ZTRWd2NOSlR3VHhKOFBBUUkzemZQOUhHQ1hka203bGI2eEFLZUh0amJQWnF2X053eFVsUXFmM3h0aFZIOHRZdDMtZ29pVkhqeUsxSVNtY3BLd2JxZmhyVUhDM1NOdmxHZnppLXFfQThhVDRKN0FOM24zNkI2WjdTV05xMm1QZmhZTld5NVROV0VScjBDNVhBRlVOMzR2UXpzOA?oc=5",
-        "source": "Prefeitura de Cajamar",
-        "published": "2026-12-08T19:30:00+00:00"
+        "title": "Ministra Luciana Santos participa de evento sobre os desafios da indústria brasileira",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSmx6TVZPNmNvQkJ2am5wMUVrblM1X0VaakZkd2ptS1hhMlpVdmlaWVU5b2lkZ1BTOEJybWVZbmE1VTdReXQ5UXRTNDVWMlNTcjNBZnlpMnAxSm1pal9Ublh0c3lETHN6c0trV2s0ZDVfVFotUzZtQjZhWUhtWm5qR1E1dFRqRWZfMDdadi0tcmwzX3dwNzc1dWRfWTZTQVNmVklORm5WUFpJUWVrQUtEcUpBMVJfckRPbDNKaWg5M216aXlVSWhVTFBCMkdITHBVMGtkYnVLNjJpY1R3SlVqeTNIRQ?oc=5",
+        "source": "Governo Federal",
+        "published": "2026-12-09T22:38:22+00:00"
       },
       {
-        "title": "Sal da Terra: MCTI e Embrapa entregam primeira unidade de Agricultura Biossalina",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUnJtQXotUHNFX2xRU3VWNThYMFh5S1JpS1MtS2s5SXF5bFZuZmktQmNHM2tmV1cxYndOYWc3dENUbUpEbWVBWElJWHhYOEw2VGNxMWtuUW10ZmhiNWZwUkJLNzdsNlR2SUJGSmVUS3VhQW05OHVOQzdmTlIxb3JkQ3V0RzRDamFxSnY1MDRZc0d5NXpJeUZKTEI2SEhSeW4wRks3TlNCaTZMWEhUTFVmY2dFVVVwczQ4QnQ1bEIzcjZDYU82OGdhSUVXRnNBa2h1R2dWNVpmbW50Sk0?oc=5",
-        "source": "www.gov.br",
-        "published": "2026-12-08T17:31:36+00:00"
+        "title": "Departamento de Ciência e Tecnologia Aeroespacial comemora 73 anos de pioneirismo e inovação no Setor Aeroespacial Brasileiro – Força Aérea Brasileira",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMXR4OXViaDVxY3VtNEstcTF2Mjg1MmVMLXlRRWZIRHhNNHUwNTdQZzRFWDJwdXF6MVpRUGtLYjkxZnZ5YmdrRGFPLWFXcm9CVnd4cmZ2c0Z1SnNxQ3hvTUhpUi1rcWVFREEyYkJVOVFsM1p3QjdENmd2SFI3TmQwT3NPMXFDUlZDUzR2MGtDeldXSl85LUR3X3dGUm9TRnhCT2xGMjFWSUNORFRJVmJDUF9yQ2JSLXVpWUktTG9VTE5WRG8tdlVmMDA5TWZXZnR3RG43aGladl9pU1lwZTM0aVhhMGIwc2hPdkpPVGhSckl3czh2M1hIcEJ3V19BdDNLNUpjRTY4VXl5b2NVSkVOQlJfZkU?oc=5",
+        "source": "Força Aérea Brasileira",
+        "published": "2026-12-09T20:41:07+00:00"
       },
       {
-        "title": "Poder das grandes empresas de tecnologia ameaça soberania digital dos países",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSDd2SzBTZ0gzMVQ5Y2ZXcFo3alE2bmtsZHRWOTlhdUF4RUJpaTRWc25OQ21WTkJ1UVEzSDRhSlhRbk9vOE5qaE5OSE5jczhLemE1bzZPTEx3MTVTVEs2cDlvRDlUWVNXMGVwaUNBcVBpNXNkcW5yZTFqckNQVVE5SERvN29zanB0ak5mc1RxMXhhSGZjSkJkZmZXNTlZS0VGSUlnVmZuZHpxc1JLazNz?oc=5",
-        "source": "SITEPD",
-        "published": "2026-12-08T20:24:22+00:00"
+        "title": "DCD participará de ações nacionais de fiscalização na área de tecnologia da informação em 2027",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0OTd6bHp6VEJ1VXJIZlVIT09CTmFoREtyTHBkLUZabWZGMzYzeUdiWlNjZE44ZkZIc0tGVUJPQXp1OXBYQzdadm5hdU5OcXNZanNEdDMwMGYzbkRCVFRiUk92NnNKbmc?oc=5",
+        "source": "TCE RN",
+        "published": "2026-12-09T17:21:59+00:00"
       },
       {
-        "title": "Regulação digital não deve se limitar à tecnologia, diz SWF",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBic3BrOWhKbmZsQm54eVNOOXV6czBFYndtVkdoaUhOMUthWXFhclNlcS10QWdfXzU5UzNYNEJFRkQxdmpWblhUWjdmTXBFVXk5NzNwa21vWklocThRbFA2Y2dYTU9XTjJWcTlJOUZudGgzRmdyYVJxQnktT1Bfd2c?oc=5",
-        "source": "Mobile Time",
-        "published": "2026-12-08T20:04:23+00:00"
+        "title": "TJDFT lidera ranking nacional de tecnologia no Prêmio CNJ de Qualidade 2026",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVnZtWkVmV2QyRjlBd1pwX0lzQ1dvMDFNcVo2cVFZRVRFVWFmc0dXOUJCMURSRmIydjlYUVhKbWJxZy1kUC1sdzdrdEltbzVHU3ZQaU9jbUoyRkdXOHg4S2dKdml2V1lJYXlKZlRQbEhNbW1yQk94SkpJNVR2RzkzTTg1Qk1iTzU3VGRjMXZHME5JNkNGOFZiSVFVYV9PbzRBY0pzSWk5UXpSMlhNc0VEVk4xcmhGV243Y0xoVE85cUZPNFdxeDltQ1hkanlnOXplYUlXWnFGZlM0a05DYXBV?oc=5",
+        "source": "TJDFT",
+        "published": "2026-12-09T21:17:15+00:00"
       },
       {
-        "title": "Web trading: como a tecnologia está transformando o acesso aos mercados financeiros",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2RxSmhyWkdDMnJWRXZvaHZHVkxBQzltQ2NiVlJTSVdSWXVTN2JxcDdBV1Iyc0JqeXhHcDl3cVNtZjJ0djFRU1JNQjlFOUtZX2lTTTBsQVpQSkd3ZTc3WW8xYmRfVE0yTDZYWUlaLXBfc016blBCVnZYWDZrdHYwcXFNU2FrdTU5N015NmRlcnFHUHFYTk51cklJMVhYeHN2VlB4R2VvWWp1Z0VhejB0U05qc0Z3Zw?oc=5",
-        "source": "Monitor Mercantil",
-        "published": "2026-12-08T18:45:26+00:00"
+        "title": "3º Festival SESI de Ciência, Tecnologia e Inovação celebra 20 anos de Robótica",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOd0ZrdHYzd3E0QUdLcjVOMl9IYkdmSWx6Y0lUb1NjNG56OEpCZHJCVkowNVNRZGVKUk1GblMxWVJBcEVlWjI3bm9VS3ExWlEwZnJTcXlweFhjS05NaVFsRGppakhDRmN4RG1SY1ZDaVpJUFUyRlZxOVFDeWs0aTl5dHN2Q2ZaRDcwWjJyVzdCNGZvZmZZMFR3UjMwZDN5bW8xVWVGVW5OMktOcGh6SlVjaGVhb0tlejZvSDIxVEw5aEpZWlE0TnVjZV9uUDZJZW92Qi1XMHhFY1Rxbk1RRmU4OXZXak5CS1ZydVFEdUNlYTdhajJ6blVSUXM4MWZFWl9G?oc=5",
+        "source": "Sistema FIEB",
+        "published": "2026-12-09T19:07:39+00:00"
       },
       {
-        "title": "Momento Tecnologia #163: Semáforos adaptativos",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTRhWjhwRHdlM1JJRDFfaTVNMHROZ00wTjFJUUtSaWdoUU1OcVUzMFluRWtwUWtWNjVOME1mRUxFX2JaNzRVcHE5NG00YkhIZm1VNTZaMXVxT0Z2ZjFGUEplM0ptNHlVNWdxT0JjMzhfRllEQ01KT1R1SldGM2VIVA?oc=5",
-        "source": "Jornal da USP",
-        "published": "2026-12-08T13:53:00+00:00"
+        "title": "Maricá está com inscrições abertas para cursos de tecnologia, idiomas, beleza e esportes nas Casas da Juventude",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWU1IVnlieTlSN0RvTjJvTWZSeTVMZmltaXFiWDdSR3ZsSG9RV2tsWnVzaGVWZjl2ZjJZaldOOGZvWXRYM0tfY2JJaGNLU2M2V3dNOE9tamhKelJaLWlVdDlUa2tMRWkwSG8wcUxRWi1GUmZFZ1RCbmMwTkZ6YmRzRXNtSHI5Q3lVNE1ZamQtN3hVclZwUkFQZnJFcEgtMG9CTVVMdTluQVNqQ2Q1MDIzWXc2MU1ianNqcEltRXRmSGcyd3NUTUViWU5WaEdtU2JycXh3Und6MjlQbHFUQV9CVA?oc=5",
+        "source": "Prefeitura de Maricá",
+        "published": "2026-12-09T22:02:08+00:00"
       }
     ],
     "Política": [
       {
-        "title": "STF pode adiar a reforma tributária? Entenda a controvérsia",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjlqcEsxMEZpNVJybk9JcGVVb3UtcXBwdE11ZTVSMDk2QXVNaUhZcUhKZE00c3NVUnROZl9xbkRMdzhQcEVxZ3lsMkZQRlhyNUZ0R2JZbjZ1bE5wT3oyZlFzMklvUlZMOFJoRkxGLTJjLVNBUUkwdXFNQlR6VXg2R3pIczdMRlo4eHd0UzcwWjc3Z19Wb2VLV0pLU2RqQllGZzFB?oc=5",
-        "source": "Migalhas",
-        "published": "2026-12-08T21:22:31+00:00"
-      },
-      {
-        "title": "Ação sobre segundo turno no Rio tem voto divergente no STF",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSF9sRVhqZ2VJVXF0aGx6aVQ2T3E2ZUMwajZQdVNJQkdtb2c3bTNqbzY2RGhNSzRUamloa1RJNEY5bHVmMzNGejNGd1NrVTNTVlBNU2RWNHJnQlEwdXBtWDI5TlNrRy1jTGJYNG92MnFia0J6cGRfWUlUdlFsYU52RkRXRjZUZHJjaFlNMXBJc29CY1l4bjc2UkIwbWRqQy1NaEVfbnowUl9xdElVVHRyLTRYeFVzM1U3QjNLSHBwbUp5WVRRQ3F4NlV3NWRCWUcwTmc?oc=5",
-        "source": "Agência Brasil",
-        "published": "2026-12-08T12:34:00+00:00"
-      },
-      {
-        "title": "Após 40 anos no Congresso, Paim é elogiado por firmeza, cortesia e boa política",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVEpTZjhaZ1MxZWdHUU5yTTU5UlFJbk9sZC1JOWhTTG54dmdvQm5tOWpkZVkyVEEybTdIRXh0RlQ1V0dUZVNjYkhOWk9IOVRoZzJ4Y2lxaU1rOU51TXZUdGgtT3dfZWxVT0RLZ2YzVGZjZHZBcUpCUGttcGF6ZXEyVVRkQl9IQ1NkUUtybC1reVhCemd3dndNTmVnTWwwNktHUzBsdjlBeC1wMFpGRVJGZ1pKR3BpdUNiYmliUEVDR3BpR2lYRl9uY3NYcW1JV2c?oc=5",
+        "title": "Congresso pode votar nesta quinta projeto da LDO e 28 vetos presidenciais",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnMzVm40R091N3lHRTlNUlU4OG56OEthM3BsQ0FpX21XSExVMmNQSDJmcHV3QWxtQlp0Nm05NXdTZmNQSFRfWks5OENyZDNTam0yNUJ3TEt3QkhvY1JGRjJ0UXFoclpyV2FnYjR3RzlTUTdkUC00UW8wWFdiS0FJNW56OFEyRTI5OTdINVFHQ2JPb1Q3OVNYRnctVm1JWGRNQ0NMbG92VjlST0ktTEdrSUczcWFTM19hRURfRkZzUl91RWpyWWZTSmdn?oc=5",
         "source": "Senado Federal",
-        "published": "2026-12-08T18:36:06+00:00"
+        "published": "2026-12-09T22:17:19+00:00"
       },
       {
-        "title": "Presidente Lula participa de evento dos 300 dias do Pacto de Enfrentamento ao Feminicídio",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOakdTRDNJX01fSmpPeXdhLW5HQUQtdnhQR0ZUUVdFTTZmWHdtcy1FdXY1THk4cFlucGxtUWprc3lqaWhReTByOUlLVjBsbDQ0ZlZnMkluZ3VJbVNXWl9HTkZlZWloLVg5RzV2UGx3RmszOE05R1NUT09BWGJHdEFwbklmUHlSYXN5enVKcVEyY3c1WW9JSGxlWEstbnlkMl9tZFNUY2tGSF9zNkljamhNTmlQb01URXRvRzZoYkF3LWFMb0NLRGVvbFRsSmRXOUxKenY3LXJVbDlCUFlKWTZ6c241WThYQzR3R21JbkVUTi04N00?oc=5",
-        "source": "www.gov.br",
-        "published": "2026-12-08T17:17:21+00:00"
+        "title": "PF entrega relatório com informações complementares de ministros do STF e caso Master",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeThYN3Z4VHQ3UnVkWF81dERkYW1xenJxQkpFS29yNy1aV3pYSGl2U09IaUhfRVlSbENCRE5fTmY4WkxzUjFvZV9ueWxvTEFPTUloTjd4ZFBnOHhoeVRYMFBfSUMtdUlIdW9MM2FlY0pZZ19qWV81UEtobE0tZTlRbEhGUUczb3FkTnpXcFVwN2h4SURHTHZSd09UUEsxNWFUTHdZd3RaWFp4RTE3X1VsVngwR3dtUDNFamtWLTZwdw?oc=5",
+        "source": "JOTA Info",
+        "published": "2026-12-09T21:18:17+00:00"
       },
       {
-        "title": "UFU conquista quatro dos nove prêmios do Congresso Brasileiro de Engenharia Biomédica",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWlVcUZMUWctWi1WMmtCLWNnZ0dsNklXWG1FTlFUTjVhcTlXS1RhT2dXMVp5WlFlYzBXWWZhV0MwOE5SZ080dVJLdG9HRzVUY0N3M0wwNHNDeE5QMk9RTl90czBFM2xMT3hBOTloVHlkUVRDU3VZVHlDWTJGcHQxNzFHVzVESzlKVWNzMUxEVThoUlJ4WjNrUlFBWVJWUTJ0YkRoTDhkT0U2X3JzSl9wSk1kdndVZ3M?oc=5",
-        "source": "Comunica UFU",
-        "published": "2026-12-08T13:36:00+00:00"
+        "title": "Jundiaí avança nos preparativos para sediar Congresso Nacional de Saneamento em 2027",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZXVUSmNWclI4NkNMVnl4MFdlSUF3b1E4Q3hmNm8ybG5OUnBmX3hqbkxla1Q4dnRWdDY5QWJTTXZZR1pCc21nOWlpYm8wVW5ZRE5EVGNoTWtqdlZ2eDVzZVduNXNOU0xTakVyRnkyZk5sWEY4ZzFicDh1X0hqYnk5V0JwWm0tUjhUTHFQMlN1UlNjVnJEY3dqaDZrWl9MSHl6NVI0b3B5c09Oek9FaTNIU1VEUG1MUTFkT015OTBzRmJzOFUxeGRPOFV4cw?oc=5",
+        "source": "Prefeitura de Jundiaí",
+        "published": "2026-12-09T19:55:00+00:00"
       },
       {
-        "title": "Artigo: Agências reguladoras: Congresso quer piorar o que já não está bom",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSXRhbTJDdjdWUEgxcmFMTlcyLTRBaFpPTGVtR1k0NTF5bGJmbWxOUDJWUXhvaU5Icm1TcXg0NldYSkh6ZmhCbGtXQ05hOURPOERNUmwyQ0ZiTFRlTmQ0Zk51bGxhLWxsQjJMZnZMbjdWUkxKb3hkWE85TXlUanA3cnNaMlEzVExZTTR5b3doMFlVQUNFSERYQVNhbjkyb05Wazg1OWFmVGRNYnc4X2s2QXk3MEVqTUlaVlI3RGIzUHZEY0dnd1cwa0xnYlZaZkhleno0RtIB4wFBVV95cUxQamQtMzJtMzVqSW5KZnJZYkpCN2Q2QUtqcTVIRjVBN2xrLTBwamxoTDFRTGFzTjd2eWVjeTRhcDdHM1BYbmRPTWtPekwxdkJFVjFVSlU2RnhFWTFuR044a1cxWlZZOW1Xd2VYalhFbWlBT256U01SczBuQ0R6b0Jja2xfVDFQVkNPdzZBYU1NeXRaV21OR2xJenR2R0RvVmhMNHA0dGRLd0R5NnF6QXkyVDlFclJrOFRoVTZyNFdVMTdXVGszVG9XV0gzd3g5RDBDQ3h5eXRGYi02NlZiMXF0b19ZWQ?oc=5",
+        "title": "STF mantém direito de consulta prévia a povos indígenas",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdVZ2QkxlNkRNUWZFNW9HWWlZRzk3V2hGT1lrZlNGQVpyUTlhLWJnUDdTRVZjZE1OeXY2ZEdkazUwVUlld1dJNHRnUTJWdGJrcWh1RFdpNUx4MERaakZBdUpoVnV3bUtYbWdzLXJHUVcwUGRMUHMxekVGZFZhUE9VZXFidEdhX3BOQ2t2ZTg2bG90aEM2cG5NUW1DTDNqdG8tZ0laRzJBREJYNFVqRFREQk5pWURibkJHUE9RWE1yYmdYdVRvcldtX0FB?oc=5",
+        "source": "Agência Brasil",
+        "published": "2026-12-09T21:46:00+00:00"
+      },
+      {
+        "title": "PF envia relatórios do Master ao STF com indícios de crimes contra Moraes, Toffoli e Nunes Marques",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWThTOTBfcHRVXzBPTGxOQng1b0h4SDdkZXZkZ3l1dGJYcWNwc3Y0WHlOSG9Ia2k1MTNkbklrVmFBYmpKd2VnTVMwbDkwR2dWTjlidzRkQWljRTk4dURDNXFpeHNuZjJLbjRTZUgweTRFd2FNb3BkTjNSVWZTa05vUEttZmFsWGY5TVpLOG9tNG1vUjB6M2t0OVg5U2VGcFBQclZrTHViM0NlRkdQc0JiZzRGc2VybE1wZzBDaTAybU1LV1pfSWpvczYzX3BqWHJ5bW1XVEU4N01qc3BXcUNZbmxIWdIB8gFBVV95cUxPbWdzb3QxTlY3M0pFeXVpWWVPQ3pfVlp6MFhUNVhVc1ZVYUNpWDRlQlZpSzBjTVNQcW9qMnh0aktRdW5qOUNxNWhLYm9JU0U0ektTTE5XV3liYXhjWHhOTEE5X3hZN0llXzlZeW9hUmxhUlA2VHBucjYwUW51MXpXZl84ZWFlR2U2SjUyY1lkdURteDRpTjVoZk9oVGJGOWhDbEQ2WjBFVlJsN1NVYl9HOGhUdUZiSXF0eEhKaGRlS2JFbEZqOGo3SHNIR3Zzclo3LUVoY1ZHOUc0ME9zVkdmYkhCMlpqZnN1cElVWnVod2Q3UQ?oc=5",
         "source": "O GLOBO",
-        "published": "2026-12-08T21:29:38+00:00"
+        "published": "2026-12-09T20:48:37+00:00"
+      },
+      {
+        "title": "Cagece é anfitriã de congresso que debate as perspectivas e os desafios do saneamento no país",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZy1MWnpQMTJVVkp2allFV0trTGF0ZGtRSGZmTW5ZNG5GdmVJSGwycVZHdDlNYlRoZ2p2RDN4YUMyam85VGhSX3MwcXN5VjN1WFZieC1BZDEtMUg5V1VvOE5qQWVwN2dSRGVuelp2SV9xUU81N2JoSVVoakUzb1gwa1BNNmIxdGZCVXdaaUR5MEtWSTZyUThNZS03NThud0lxSGlUOTZUcVlEcjNrb0d0aXlvdjV5Rm1qWElhZWFJVmExSC1VV3c?oc=5",
+        "source": "Governo do Estado do Ceará",
+        "published": "2026-12-09T19:11:55+00:00"
       }
     ],
     "Economia Brasileira": [
       {
-        "title": "Copom abre reunião nesta terça sob expectativa de manter Selic em 13,75%",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjhWX0pBRDM1WWN1SFBpMGRWTW1Bdy1IZXRjMGNpSnBZRzhOQllFQ3Y4c0ZJakZHV1FZTmpQRjdWVmVrNW1kUTZLQzZCMlFfRElldVlISHBHaVdnSkd3bzVIVVJta1NnbHBSU1d4Ulpwbno2TkJtak81dC1xemNGS3ZMZGRhdHN0bnd0X2ZfbTR2UQ?oc=5",
+        "title": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmYyem1hUzJDWmQ3YnlWd0ZlTlItRDM0YmJTajdGc0JWeTh2Z0VGZFRsUTcza0hUZmpUQ2EyYy1Laks4OTUzeFIySFp5NG9oMlUyUFBMbk1FZGRjWE9DM0g2T0RVTUgzT2VNSjY4M2VfMXBrOU1lOHBDVDkwSDZkQ1pQTzVGUmx3aTl3MFdPV21zZlhFUXhxOFFob3lEX3hBSm9GVGZrTWNkS2NUOFUzMHBLaWg1SzB0WWtxbzhyTFc?oc=5",
+        "source": "Agência Brasil",
+        "published": "2026-12-09T21:57:00+00:00"
+      },
+      {
+        "title": "Copom mantém taxa básica de juros da economia em 13,75% ao ano",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzFQQ0Z4dEdRd1BNMk91SHpGQkxOSzg4YS0zeEE5cFRFZlJTQ1BtdGlNRzlLYU51UTdTNFctTUNDX1gtZUZGOS1qLWNxNllXNjNuVHdidmptczZNV0szMlFjcjFrQURMX1ZPR05EX2dVM0VRNFdQLXNYWnBibmJPektyZWJCSHpkRTNBUFFCcWR3ZXk1WWs0MEVnYTUzTkp3Y1pFa1I5T3VqMzBfTXE1cWFFQnlhMXlqQlRKN2VkONIBzgFBVV95cUxNc2pzYW9oTVhtR29SRzJhalk2VnVsWFBFTFdMVTA0b0hjN1Y2TmJzSXE5c25UbEJQV1EwbDZqdHd3WWwxU1E4cXhQUk55SE53RUk1QlRhYmtVT3BaNHV3VENxZkJMMWxDQ1hmYVNiUTdDcTVDbGE3ZzBmVE9remdCQTl5QWtyQUhoczFwM2pYdG9BSGtHSVdxZmdBRFZUTFp4X0FWeTdJcEdoMUo3NE9MRURhN1hNaUVUMWlFR0hzcl9pRUJQcDFUTnlWZzBrUQ?oc=5",
+        "source": "G1",
+        "published": "2026-12-09T21:54:31+00:00"
+      },
+      {
+        "title": "Banco Central mantém taxa Selic em 13,75% ao ano na última reunião de 2026",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNHVpeWsyNmgzUjRPemM0ekxRdnVXMUlUTXp1U0Y1UGJlRFZyOWdBTTVsenY1eWZheEZ6ZmxKMVBqUlRXT0s1cGFIeHNRTU0ydkVZMGZBNHRiMGRONTRHUUFBdW03MDU0eHBnSEpRX2s1RFBHTGlkT3VES29VYk5lYnJTc29XN1pIeXJVVUh1d2hlUERfeGozR1ZpUXRLQ044b1p5RkNRbXBEcGlLRGl1Qjh0NmxLY0Jk?oc=5",
         "source": "UOL Economia",
-        "published": "2026-12-08T08:30:00+00:00"
+        "published": "2026-12-09T22:38:17+00:00"
       },
       {
-        "title": "Copom encerra primeiro dia de reuniões em Brasília",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3d3SjVfVW41cU9pQVI2NXNGRXA1dWdlOUdNS1ctY2dTOW9fV3dpSDAyTkJtQTROZEJfcHVTYUVJM3hQT25iaGhURGZ5RFlnUzlpcENmNEhabERqU3JoMWRCdmR2eWpPekw4VmhENGVqR3hUQlA2b1BRbm9iMF9rSUlMOVkzMm5ydnRGNmJFYVFGcVk4TEkwVkVkTHRfbTdVQ0I1MzVJVlo3RS1t0gG7AUFVX3lxTE1ZeXNoVmpRM014bWNhSS1yYkw1V0tsYjEtWWd6RU9iUk10QkNESFB0eDB1ZGU5RUswVEhBMUhPT01DZ1M2dkdkSkRfYUV3TkNmZ09BM2I4VS1ST3YybXEySGVNVkptZ0JzYXByV3FvTWNJak12blNTY2c2Nlo3RzJfSUhQbTg4X3h1X05pVkFXVXAtV2JxSUZ4R01NTWFRTkFLWUhNN2xZcWFFVnhwbFktbFdkY0NnLVdvYUU?oc=5",
-        "source": "Valor Econômico",
-        "published": "2026-12-08T21:12:50+00:00"
+        "title": "Copom mantém Selic em 13,75% pela 2ª decisão consecutiva",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXJ4U00wMFJXakR4Ty1DRzNaYjJiblhxaVkwY1R4dzNXVzUtbFV5TFE0cGNHaUl1aXVkRHliZjV1QnlZejFOS3Q5RzlBT3F6blgxcF93ejBZQzhGZ2YxTnZoX3pmbVoycGNZV3pSM01FWEVWbWxBN0xTellraXBtcmpFVXJGX25mZnk5SUlJS2FRMjdtSE0ya3o2djV2RDg?oc=5",
+        "source": "Poder360",
+        "published": "2026-12-09T21:56:50+00:00"
       },
       {
-        "title": "Sindicato e centrais protestam em São Paulo pela redução da Selic",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzZNNmsyMkZhRk1aM3NnT01KQ2FLY3dqMGhFbXVnbHA1NUxzUTdvSHFwU013OS1vdVd0dDg1Y2JlRzExMEFTQldkTVRTaVpPSGFSWlR4N1h0RmZsbHBieHcwVFNkNkZNWVJiT0N2eDhUb2tBWFpTOUpuTlJuVnJNdEwzd1JBblhv?oc=5",
-        "source": "Sindicato dos Bancários",
-        "published": "2026-12-08T18:54:27+00:00"
+        "title": "BC mantém Selic em 13,75% na última reunião do ano e defende “serenidade e cautela”",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGcyWFctbGlFNkdLZy1XMWhQRmt3a2dOMlNza2xyMWc4V200Wm83cUVKbzRFaFlRcklmTHdiRnRpdnlrNkthVHNYQ3pHT2ExdHctdVF4d2ZwSFdQX2prbE1xaWl2QXhuUzZkZnVjdnVDX21IWTA1eDBaZ3dlSG5FUEkydFcxLURf0gGOAUFVX3lxTE5RbHZJNm03TUxzV0Radzl0RGROeks4S3pHV0I1NkhBSmlNTDZlZkVjOUhISnFCNFY5LU1uVDRXWHFKTGNkX2FIUXh5NS1nNnVHSm5yVzMzaFQ0SEJPZzlPQ2VFOXFDSlhaSlNjUVRDX3RsVjh6T3FPOW44N0N3eVVEbWpINl9TV2ROTlFJd2c?oc=5",
+        "source": "InfoMoney",
+        "published": "2026-12-09T21:53:31+00:00"
       },
       {
-        "title": "Seminário debate perspectivas para a economia brasileira no início do novo governo",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNjRnaGxFQW52VmhOZXMyNFBJTkozOE1zYnc2aTVJdXZuTXBEeUUtNVFuSHhRQllvVmRhdG1iWE83VDdRbFc0TXFHY2dxcjA1OGw1RHFZVExldnNJZnZuZ0pHOWNqYUhhYXNlREtFV3NUblhxUXNvQ3Zkdy1vRjQ5ZWs3eW5KTHF5dWpfZUIyWXJlU0swMlV3cmNVaUpOSjh1ZXNSZlozWldLY09nNVVyNg?oc=5",
-        "source": "Fundação Getulio Vargas",
-        "published": "2026-12-08T12:00:00+00:00"
-      },
-      {
-        "title": "PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS1V3UEJ0SFk1MjNjWlVvSlRmeEJBU3R4ZUt6Qm9ranVBVWxhNWJNU2VVcFI5WEZJdEFXNUdLcG8zSF9LNUZEV3d1bUxUa05Ba0dMbXlsbk54R0Z1eXdWYVFtVHVzaEkzc2VDU1dXbWxEVnl4OFFhbFl6R21XVU5WZWdjb1gwLXEyMzAyVDFBYlZfZ0NFX0dZXzFtRTVNVUJzN21Ic2dOc3FBVnZFUURQM05JM01vS0N1MWNZS3dHckVNdFpWTVViMVBiRWc?oc=5",
-        "source": "Money Times",
-        "published": "2026-12-08T20:00:00+00:00"
-      },
-      {
-        "title": "Copom deve manter a Selic em 13,75%, mas mercado está atento à aprovação do pacote fiscal e ao tom do comunicado",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb2VYaEdTamJwS0FjUGsza3FfeWxBT0dCZkV3c0VxTUllenNGdHB2ZDlKaHlKdW9ZMXFVR0Fxekh3bnkwaENpRDJEUWY1ampQNFhBMWZWR2ZmdWgxa1NncFViMFB4OTZMeXYwQlA2MXRVWGlCSEVoUU55WVNJbGJoWGpVaWhkTnk1eERfVkRMZVV6eUNweWQwWkxLOFlkLXhmVzNjeXBPanI1S1lCRXdKM2VmcTF1YnZSZ3Bnc0lOTHY1Wld4NVBLVUY4TDdFZGxzOTUxWUUwblVnYzE1UmFMTXRtQ2c?oc=5",
-        "source": "Bora Investir B3",
-        "published": "2026-12-08T17:27:00+00:00"
+        "title": "Copom desconsidera queda do PIB e erra ao manter Selic em 13,75%, aponta CNI",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZTNKZVpwYW10LTdfWW9rRE9DZS1BbTYtYzNTNU05cGtDSkwxczI0b293SWx4THJySG00akY2Y3BMcThpcFAwNmpnU2hsbjB1cnZsUFZXRkZ5NXlQWmlDMUxIaWRzVDhsdUtBRzR1SEdJWkEzcERfUG1GWDNLU1duRjNQaFBxa1h5eU5uWWVVZThRWnFHcDlnaVBkd2tnZm9fQ1VOTjlIdjdUNkx2bUg0UHdwU0tBYi1RWllfazljWmFCcUU0QlYzTXNHTTQ?oc=5",
+        "source": "Agência de Notícias da Indústria",
+        "published": "2026-12-09T23:00:53+00:00"
       }
     ],
     "Fintechs": [
@@ -273,75 +273,75 @@
         "title": "Procon-SP orienta consumidores sobre novo golpe que altera QR Code do Pix em compras online",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWtqRmlLVkRlb2c4TVlabVE2eDRxZGxkTjBHbERxQkNYLXZKbDdFcmtzUkhIZVhQREpia3BVVWJXNWJXZTBQaldxUWQ2N1JibHRoa1pIa1BhQ0JBamRlWXFXbDNpaTBDcTFVcDBlSnBmYmtfZEsyOEduUElBX1RYV0xIQ1g2WTU1RF9LZEh0cmtKNVNua2I1Qw?oc=5",
         "source": "agenciasp.sp.gov.br",
-        "published": "2026-12-08T19:28:13+00:00"
+        "published": "2026-12-09T19:37:22+00:00"
       },
       {
-        "title": "No Brasil, estratégia do Nubank é elevar receita por cliente, diz Chanes",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbEE1bVhLNUs1SXQ5aE96bVlwVHBXbDFFMGhuZzU2WjQ1TkFsWklPX25JZlNQVV9pY25IRHZaclRQdmZuY0l3U3pNc1A2NkY5Z2Qxa2NjSVA3eDRkbWdHY0ZoMW1YZTlkNEhaQzczZTdGS0dXT3NEblhmWndGSXYzLVVTV3lxRUlfZVRkeGhvVmJUTmMwWUxYRUxxNC1GdWZYR0dSbXcwWkJsN1gySUxlajViNGE1VGNRUThJcjVzLTdjazlkbnp30gHWAUFVX3lxTE9MckoxcmF2ZV8wMTZIemF0OEFiU0lrT0hjYVZKQkM5eTdYeDNEUmEwUGJUMVpkcnV1Uld4XzFmYW9vb0NZZGREemlpenlrRE5qOTV5YUtHZ0tyZi1fQ1RydFpkMzBXVGVJbkZlYlZNcXk3RHQ4cFp4Ynd6cjdMMGNpSU04dHdvNTk4amRZMzhyMHZTX3ZSQzlrQlBBTzFOcENxQlpLVFl1aTJJZVl2akI4bk9GcjFvd2hWWm9obk9VdWg4bzdOS2tJNGx0ajQ2OFQ4MEpQLVE?oc=5",
-        "source": "Valor Econômico",
-        "published": "2026-12-08T20:39:59+00:00"
+        "title": "Nubank projeta ROE acima de 40%; ação dispara",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KS293NTJSc0N3cG11MWRwWmIyVV81ZUI5NXVqNUs4djBpTmRNVWdxQ2FkbEhSSmFBbVluOTUzU3plNFN1SmF6YkpsNmhFVEZTSE5tLW5haUExc0t4VjVIZGZialZhT1dpOWg3amRacm50eVR0eWNtQw?oc=5",
+        "source": "Brazil Journal",
+        "published": "2026-12-09T19:54:00+00:00"
       },
       {
-        "title": "Nubank (NU) quer conquistar o mundo: David Vélez diz que mercado global esconde oportunidade de US$ 1 trilhão",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZDhZYUdIWDl1NldJcmh2VFNza0RZX2hOR3RTczkwUFh1VkRLNk5yRlpoWF9wTXAyTmFuOHdVMFRlcDQzcm9rdG5qS3k2azZBSTd1ak5YaVQ1akxWWXNNOGdoV29YWGhLM29sWHVwUS1wY2JXb2luVzFaU1BuQlNKZlpZSUZTZ016N2EyNVdPc3BpWVhRTlNvTnZraWdRNGJGMEMxM1MxeUhVeUxOTmhkbVVEaG1JRnNBREYwMWpKaUluVzdGRVZaaEw0UHVwZGJhYmstX2xSNzNCVTFOcTVyTEF3?oc=5",
-        "source": "Seu Dinheiro",
-        "published": "2026-12-08T20:58:11+00:00"
-      },
-      {
-        "title": "Nubank vê espaço para elevar receita por cliente e ampliar fatia dos lucros do setor",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX09fQ3E1YlhrRE41Z1R1VmF1ZUw2Z01HYld1Z2xhaWpMUXBxLUZ5VlBuR3RQeTJIaWJNLWFUWUlnVkE4ZV9ZTFdzTXREMWNNa0N0TlhWRDRxTjlxOXVzVmpJa2ZwWGlZS2cwVy1NZTNrejNVcmVURWo5X0xHVUZObG9GSWxwY01BNWJlRG8wUzlLekZvUEh4S1dEU2FGSDhDZFpHSG56NGN0cTh4VUJWWk53NU5PS202aldFMlVWdXI0MHo2QXV6NkhR0gHeAUFVX3lxTFBuQmlIWjVsRTQyVExGOS1iVThJbWJTblo0TkdvLUxEenJsZ3lUSVc3Y1hBMFRCTnl3UjkweEdKQTJiQVFlSGZ0NHhrdHZnc2ZrN3pwYWxQRFlYVkROcHA1NE5IYzZ1N0EtMzRzZ1cwa2hMWFdhVkMxdDdfRUFQRE5UTG5aamI4RGhCOWVhUm9zTDNUS1lROHNtLUs4VGlYejJJb3lXbHJscXVidnRhd01LS1dWU29Fb2tUeXZQVFlFWjdONmFsdndGOG11V3FuUENuT1d6U0lvd1VpLXBWQQ?oc=5",
+        "title": "Nubank é ‘cada vez menos um banco brasileiro’ e mais uma empresa de tecnologia global, diz CEO",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdkhOUTdKeEdEbWpNazZlZVd2bFRyU25rRlF4VEFYcC1UUEltTGUtbWoxNTh5T1Rzc0VzUUdZYVVFcHRNS2VLUXppZXFRQWptLVBTaFluUnJfdFp1Y0Q2M2tBLUVVQ3U4aTZMNE1WNGgzNWZ4RzJfUDN4ZDVjR3JnWHg2VTM5eFY3X2lSbENLczNnclFnUnFsZkRGTkhmUDlMNnpoRjB0Q0RXUEVTMDM1UW5lYmpqQS16MERUZGFSNktiQndOUEtIcjVLZTVxLUE4bEdF0gHnAUFVX3lxTE1RdXJsV1JzakFCdnV6dlptQmx5YkN3ejdGQ0RqTDh4QWFCSkRQYXBNVWpDeElRcjFnTzFzZlkwekVlWmFZNDVRQnRPSnZIVXBGcTlKQjJCUmhxT2hCdE1Zd3hFQldEMXU1R190M3U5NHNtXzg1ZkV5dDVmUkFPbm1PUU5fNGdWbFE5X2phTGdSb3NkVmlYd0M1MDE2SnBlTjd3LW5xUnhMYUxsMXZ5NllpTUdlZXdLUWFBUGd5ekRGSFNTUVdvZXVRcFBlOHpSdVZNQjhsS05aaXJHWVNUbFhfZmJVc0thTQ?oc=5",
         "source": "Bloomberg Línea Brasil",
-        "published": "2026-12-08T21:25:21+00:00"
+        "published": "2026-12-09T22:53:29+00:00"
       },
       {
-        "title": "Nubank (ROXO34) vê oportunidade global de mais de US$ 1 trilhão e aposta em expansão internacional, diz David Vélez",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2FubEp6Znd5anhiN1dPQVBRM1g5X2pUMmt2RDI1RW53cDFzQWpYRE5RNGZFVF9IYmR6cFROd0lWZ0kyOEs4VkhWSmJhYzQ3a19tdVFhN2ZmbVV0NXNfQmVKcXA3U2RoTzRqNDkwdEZJOUlqdVhkb2oyR19OMncwMTcxYWpScXpGY2dnNmZyTWVLTTh2ZzRkT1RzUXJLOV9LS3RxSU9XR1piQTlVQTNjcHNhZ3VQaVdTeEhtbDdULXhCWFVIOENWRkhKdndZWGlqOVExb2NfNFNnQTc0Tl9wRg?oc=5",
-        "source": "Money Times",
-        "published": "2026-12-08T20:42:00+00:00"
+        "title": "Nubank (ROXO34) prepara recompra de US$ 2 bilhões e mira dobrar lucro no Brasil",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPOHJFZ0U1WEhxNklsT1NEanZfcF9MMEFDMHVzTlFxWll1QmVuVFJkb3pqcDdobVZtS0sycXgwVU1zR28za2loaDVySnB1RXdZb0JsQ0xmMm1tRk41MUhQZ1FMX3FDTnVMclVEMXg3UGZRLXRiOVVtcdIBfkFVX3lxTE12QXQ2bWtoYU9UZm5wMEx4eU5TaGxDTkdNTDFjYkdRRlQ5b1ZrdFJXcEdraG52Vjg1LXlhNlJlSzJjTHJXTjZBUE5Bb1dMeXlSM0lnUW1keEdwcXpCbEhWY0pQOEx1VkVVTUYyalVfUjZQSTVVNkxpSEVRMThOQQ?oc=5",
+        "source": "Suno - Investimentos Inteligentes",
+        "published": "2026-12-09T19:26:04+00:00"
       },
       {
-        "title": "Nubank vê impulso de tecnologia para chegar a 100 países",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83bmJzSkZnakhFNGR4Q0dZQnpnSGtENFZMSlIxdThEZktOZUZQMGtOaG9PNS00NTVDOUtyOXBub1ZHRmJrMTVrWmg4U0FrS0ZUS082UUp5RjZ6ZVB3YUJpblBkMy1uZWl6a0dKbm1lcFBzMUdMVTdsaE5NamlrazDSAYQBQVVfeXFMTV9sa0Y1VWphVFY3RndFMWk1eU5kLUtTSEJjSWNmeEJYTnYzNFNlNVdMczktQThYeVUxRFBXcXBZT2RieHl2LWI2SGpNQjdBWWZNS1RWN1VWSndJMWs2dFFmT1BNd3UwZ1A5a1BsLXI4TTBBRlQ2SlMtWGUyV1BpckloaC1D?oc=5",
-        "source": "InvestNews",
-        "published": "2026-12-08T18:34:43+00:00"
+        "title": "Homem faz PIX de R$ 9 mil por engano e vai até a polícia pedir ajuda",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUNmcUF1djdLUHV2bVYzQnJvdXpSYWozM3luSG5qS2VReXpmc1hFYmdGNjU2dTNhVjhDWWI0WVVjOGtGWlRZR0czdS11ZkV4TDhQN2lNZzJPejg1ZW0zdWxvNVE0UXpBSFJRYmY2TG5uNDJNdHI2czFPSzZYMWdUSGE3aWJIUU93cVZFdENDdFFQMm5GRDd4WlBoQ3VRRF96ekpnT0hCRXNtMWhTaVZEdmRzQUVtZy1mWXlPUWJEb9IBzgFBVV95cUxOZU9mMVl2aTNQQ2dkcmFzLVI0VjRRR1pSbm9fTWg3OGpwWndmWjZ6LWJYTWh6WkhyOWI3NlBOdUFxLWVBTTJ5TlRhU3cza1JBekVycm0zRlJWZFJQX0V4V243cVZzbmxxbkZ2Y1AyVlF3WFNpNjFfcjI5MEF3cVV5V1F4ZWhoUTA5d3Y2dmMzaGliWmNxYUJJMTc1NGpRUVdJWDBpcDFoUkxnR2xaOC1jbkxQbXZqVFM1c1d0RVVIc2tpcHZiS0x1VFMzX3J1Zw?oc=5",
+        "source": "G1",
+        "published": "2026-12-09T22:39:14+00:00"
+      },
+      {
+        "title": "Pagamentos de brasileiros no exterior via Pix avançam 62,65% no 3º trimestre, diz empresa",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWUl2akZ6QTNTbXVrdVBwNE9ibUNFcXJRcFJ3Snl6V01wSjZ1NFFVeTM2MnpkNTNnVEtfZU95OHI2dUFDUmVnX0FsRFltRFUwWU1CQktVVmV4ZlE2ekpWdmNpcUFEcEd2VFl1MHV5QnFBSXJlMFZmSW1Ya3AzTkNqU0pVMUZSdkFoYl9RMzNfTU1aLU1tZEUyMm5jNk9uSFh2ZDNLbjRielQzWFhaVndoWnkwaGNjUElfY29sNzRxR0NFSzRQWlh5T3dpME9qa1BvZ3B3WA?oc=5",
+        "source": "Folha de S.Paulo",
+        "published": "2026-12-09T19:58:00+00:00"
       }
     ],
     "Jiu-Jitsu": [
       {
-        "title": "Estudante da ETI Padre Josimo é campeã mundial de jiu-jitsu em São Paulo",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVdZeGhWN1B6NFEyLVhxM1pWUUN1ZFg4dS1JcEhGZUplcktwOGYtWU1YYzlnME9JcXdhSjVzVlFOQzUzd3NXc2JiNzNZMklxR3RoZDN4ODNOMlctbFdQMUJEdFl0eVQ4c3FZT3dEMGRmMWlWNUJDUkNYYkhFUml2b0NfbWZHcWRxQTR5c2EwdnpkWGZ6RHhjYUl2NjcxZWNVUE02VU9qSjZOR1ZWWHE5RV9qSVVEVXc?oc=5",
-        "source": "Prefeitura de Palmas",
-        "published": "2026-12-08T19:16:08+00:00"
-      },
-      {
-        "title": "Atleta de 12 anos de Saquarema conquista título mundial de Jiu-Jitsu Kids",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcWdZZnZmbHQ3cm14X2ZkRm9QeHpwMGF1RktjV2t6YnJUYVBkMXpOaU02UjZwN2Y3ZUZRemRFQUhsb0FPRVlId2h6VWJBOEN4d0F1eGlMNlJGVE1RcU15dWl5N0UwRllrRko5dEtsZEp0dTNucG01cUVneGp2OUVNQ2FJbE5WV3pLUHJfanhBY09tamFfSnFKb1F3V1d5bVVPXzBpZ0YyWjZISmVIbVRLU2RXYjJRUmprMHU4VU1lWWxteXJjRTNTOTlPcE0zUnhBTk9Na00xc9IB5gFBVV95cUxQdENMekZwT1B3TXU5ZTM2XzZGNHJMMG9lRWdHT0J4dmN3dkFsYlJidW9CZE1FLWdSTGQyWVE0Z3FXeVBpdjBKMVJObWNCcHNpVFdJWHNlSVI1a2d2ZlZpaGRXelRobTRsTkNLbElUZ1pEdlNpUHBESDY4ZE95VzZONlNUdnItTE0zVHg3bFlaaVJsMHRPSkVQYnp1dE9JVFZnN2ZEbkVUWmd6VEFvaE9FNmZidGRpa25kcS1hTl95X3ZjR3lnR1loZTlsaUdWcjJrT3YwNkJ6ejZEUHBCZlhMWlFia2ZEUQ?oc=5",
+        "title": "Murilo Guedes conquista Mundial de Jiu-Jitsu Kids sem sofrer pontos",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRFRET3ZHQWc0Slgwc0ZLRkQyY2JGXzRZZmtaMUNLVmtBWU1HRzF4YWJ1TUdvSFJuOXpCNmgwZlI1OTY1S2RTcFI0WjhTT1J5WDJubG1PR0JJMk8tMjJFM1hxNFE5TG4wdVphV2NxVVBTck5mdE1ZSGJiVEcxOWpkMzVRcE5wQnBuV19sQ1ZxYmg1ZUFGeVFXR0hKV2JaUDViU3JoVEtYU1E3VkdSZXhTNkJMaDBfcFQwd0RLLXNyYmVHOVRaV2lxWWI4NU_SAdsBQVVfeXFMTmtnQUhCbzI2Y2tvbzZjNlhWMmFvTUUzeFhwZFhrb1pKVGpzZDc5Q1ROR0tCdkFaNmZxS3NlODNNXzNrV3JaNTlVS1E3VVpzbVVmOHpwR2ZqVEhaZTY5OXp5MmlQb3BJT0NFTjRPZ2JHS29TR1ZfLUtwdXRicXNMTU9LaVJ2Q1VxZ1J6RlRaUmVkS29hTVdybmtCTFlQMFVyMWVvWE1ZRjYzYVY4MXdMaTlOdDd3dy1iZHFHMklZVkYyWUM5OERpeF93bFFSaHI4UjNscTdtMWpNVmJN?oc=5",
         "source": "ge",
-        "published": "2026-12-08T14:17:29+00:00"
+        "published": "2026-12-09T16:01:04+00:00"
       },
       {
-        "title": "Estudante de Palmas ganha título mundial de jiu-jitsu em São Paulo",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHBKV1BOa19zYm53dFZkSXBBeFZCUUlDWmZtcERUZVlLbklGNktUT05xamx4YzV2X2dGZ2pVQm8yVVgyTzRud1Nla3RrM3RDZmFydFhFeUlmbU1BOXllRU01bnVuN0hQSm50RHlhYkFPZFpvaWl5UUZRQ2JtZnNId0gxcnc1NTAxSzd6dV9Ba1BoMXNkeGExd3djNjZYcTFOZ2tvdjg2QWxXVWNmTW03TnR5M1FGdFJZMU5SNQ?oc=5",
-        "source": "Jornal Opção | Tocantins",
-        "published": "2026-12-08T20:06:00+00:00"
+        "title": "Amazonense Omar Salum Neto brilha no jiu-jitsu dos EUA e conquista ouros em três ligas internacionais",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXRmZlJoQmRQaU5zc3lrRUN0dUtNOUZCQnA5ekNJYmlBelVUTXhzNHk1aHdWMGlOSFRfMy10VXZfa2pqamxrU3NaLVN6QWpvZTlFVkJrX1BMWndWLUVqdl83aU9VZ29aT0hjLTRTOG9lMDNLWWJPeGp5SEw3ZGNKLU01QmtJTGRyZXN2Z0tTd09XN2tYYUljT3NaZFN3MDdjYWRZYXBlcGJ3Y3VQNkpXVkNjTVV2c2JEQ0RSX0t0RmNJNUsxSHprRHBjZHZna3c4ZTJV0gHbAUFVX3lxTFB3QTJPT3MzOHZxaGtZVW43SENsQ2s4SWtqM2tPMnZDVUU3VXl2d2s4ZUxHMlF3b19mQnRWR25ac3RoLWZkTHRINHJjUmRxa2VrWUJDRERSWEotU0tsT01mNHNIV2k5Q0pXQzNnWEdqVmtNeDhObm5OVnlGU2xzUXFDSVpZXzNqeXMyVW5iWEo3RTByZnRVS1NJRzNnSVA2MVFDNHFnd0VpLXo0ZmVxRThfR1ZXWWFxamE2NjU0YmhwQ3V1RkxHSF9taWFmM0R0WnRoTkU2YmpPZGxYRQ?oc=5",
+        "source": "Portal Esporte Manaus",
+        "published": "2026-12-09T18:43:54+00:00"
       },
       {
-        "title": "Jiu-jitsu: atletas de Teresópolis conquistam títulos em São Paulo e no Rio de Janeiro",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbWZSd0wxRzlrNk9zOXNxZVZPUEdmOTJ5SVZDZmd5WFdSa01BUkJiMEJPV3ZvX1QxNnpEb1ZBSjhQM2x6T2FGNm9iQ09WdlJiYzRnQXd6bjhWeXo4RkJEOHFSZldLdUJYRGt3OFVrcmx2VW5IRUxfZzV2UjVlajR0RVFxaE12c0JLZGNtVmhOamF6Mk1fMFd5ejlaZ0I2bUpKWk9ZdUxlajd3MWZLbTJkbnBkTW5HdjgxbEIw?oc=5",
-        "source": "O Diário de Teresópolis",
-        "published": "2026-12-08T20:23:01+00:00"
+        "title": "Amazonense se torna campeão mundial de Jiu-Jitsu em São Paulo",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXh2TlNfSDNoaTlNOXhobDFKVFFYZmFMNFJ4TEZyTUJTQmlFdGp1eTNkRzNibjZ3Y2ppektaNUplSEJXM0dGQWlGUHNON19OQlk1QjRtMVlxS3dZeDdhOFlza3I2QnRadllwVHcwbXhNTGVsSmNvcFVVYXc0RzJxcU50YWUydHF6Z09QZC1B?oc=5",
+        "source": "Portal Você Online",
+        "published": "2026-12-09T14:20:36+00:00"
       },
       {
-        "title": "Petrópolis é a 13ª cidade do Brasil com mais academias de jiu-jitsu por habitante, segundo levantamento",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaDJ3WVVQNnpFSndWZG1lTk1FbURIS0RHTWtFZkNrbkpQZ0R3M1VOcGlweXVvMVRJdDM4QzJjYTVhX25uN2Y0Zmt5eHVydjF6ZTM3aWRzY3owdVRzTXVJZDRGVm9fd3pHUDdoOUN2ZWtaRTdiald6eld5b0NHVDNvNE1BalBFZ0VXY2VvdkdROEdLQlRXLVdzbkhfOXQ0WjhQMTRucXhsTU9OMXVCQWo2X0JXUkZTbWlzVW9vOFJURTdhaEJaV2F0SlY5dWtxclFPcWRISFRvWUgta2U2NlVaeA?oc=5",
-        "source": "Tribuna de Petrópolis",
-        "published": "2026-12-08T20:35:12+00:00"
+        "title": "Aos 13 anos, estudante da ETI Padre Josimo é campeã mundial de jiu-jitsu em São Paulo",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXJpT0Z1QWkycTAzNXQyLUpmUzNoOXlrSW1SbmY5Q0o2b0U0Smx3UXhBbnZQYUNESmtRWmd3QWJDLTIwelloWGRvLXVqZTUwdFljSUNQLU5SNnNFakFzV3VGdzNTZUZHbHRmd3pJVlVERTNNOTdCQ2F2TTRXR2xfUWJITTB5dS16Z3dZb2tFWk5JbHpRLXM5U2ZDTDJIWE5RWU5ZUTlnREZwbGNqalBlS1Z3VUd0R1htM0Rzdg?oc=5",
+        "source": "Conexão Tocantins",
+        "published": "2026-12-09T19:27:30+00:00"
       },
       {
-        "title": "Copa do Brasil de Jiu-Jitsu reúne 1.500 atletas em Feira de Santana e destaca talentos de diferentes estados",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdVJ1Q3d3Skprd1BzWVZZelVNWFl1am5VQXBlYkJQVWQ2NmFjSmVyYV93STlQdjE2Nm9ZYl9fRnJiUHhOd01mbXpJbFVIanNaOVdSYkR5RVpXYkZXN2hXaHdzWFZoaHY3N2sxQkpsclp4Y1cxV1l0NWttS1JnRXM3OFJUNmRhWmZNUzNESlV0QTdfTGtPb05NbnRiMFVwWjdjRW1SUUNpUHZaRVlubHRyT204clUyblAtc2xzMnppRmR5TXBEMzEzSWgxUm9xaGxRUGNYY0JHazNUcEJhc2dReFpIT0w?oc=5",
-        "source": "Jornal Grande Bahia",
-        "published": "2026-12-08T12:30:49+00:00"
+        "title": "Amazonense conquista ouros em três ligas internacionais de jiu-jítsu nos EUA",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOejQtY19OOVpmanFmSkxiSTYtdjJVN1NMbnFqX1Nzemo5SmktdXRjeEprdy11cFhWX2FnT1dpSlUyYUN2S0swSUFZT2tPbTJaLUxKVUZ2RWtQUUdUdXdrYURkN2tIVFN0UjJndm5Yd2pTYXVoai1tWWFTclNvQ3Nrb2hORDNJelhaeTN3QmoxanB1V3pyeE1uakVSc3BYUEJzQW5zZQ?oc=5",
+        "source": "Amazonas1",
+        "published": "2026-12-09T18:57:00+00:00"
+      },
+      {
+        "title": "Frutal abriga o Circuito Triângulo Mineiro de Jiu-Jitsu",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUUx5WDRubDRMaDVRbUt0YlhwWExhMVF1bFR2Nmd5TWJKMGo0a0VQdHdQbjhpQXJ5bXp1YUIzNmpXSXJudE1oMFJkOVJhOFlXMVNRaXQ3UXZIcGZKc3JMQWJ3ajJpSDJsSkxIRmxrSGFVU1dtRVptc3hlUS1UbmNxZ1V4azRFSXdoNThGVGQ5aFdMT09tTFE?oc=5",
+        "source": "Jornal Panorama Minas",
+        "published": "2026-12-09T13:55:16+00:00"
       }
     ],
     "Campeonatos de Jiu-Jitsu SP": [
@@ -361,7 +361,7 @@
         "title": "Santareno Pedro Henrique conquista título mundial de jiu-jitsu em São Paulo",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRkxnX3FkU183dTFic3pFWmJMVU5UeERLMFp2cGpQd2hkWjFqYmJJZ1F2Vm9tc2haM0dib2lUZnYtTlFoMWhrU3NOb1pqYm0ta01Mb0stYXYzbEhHOVZTTlNkY3FsVlNjUHlZcGdrWnptU3VnZnpYSjZILWIwbWNpaWtyUzBmVmdVYkZPUHprZlRfYW93OU4wUS11VnJ3THRaQm00Sk5DWDNjTFE2VENNMUliTUFfemF1Y1dBYTd6VmxaWjhzeTBwWGZ1NWpkYmlaX2lKN3djY9IB5gFBVV95cUxPOEF1ZWxxWnF0cU1rOXBmcTNiNUJSYzhCdF9mOGtmdU1aaXBUdWJDekppbmZtMmhNUi1sdGZ1c1h5VExMTDVCbEwyQVBmTkxiQmc2bDhBcmlFb1pvQjQ1blZ0Y1gzZDFaUzZHcTQ2em9xRnpIblRZdlFIcURrNXY3R2ZGcHBBd0IyVkVMQi04Y21PZXBtcWJ2djlncXdsdGlRTTV3UWtpMDc2dWxCR3ZuX3FFMWhJY3BBeFdtNVJSbGQ2T1RDR2JEdXVYdUtfYkZKbG9wWDRYQ1NNa1NhYUplcWZGX1BpQQ?oc=5",
         "source": "ge",
-        "published": "2026-11-30T20:26:42+00:00"
+        "published": "2026-11-30T08:00:00+00:00"
       },
       {
         "title": "Atleta de Canoas conquista o terceiro lugar no Campeonato Mundial de Jiu-Jitsu Esportivo",
@@ -376,34 +376,34 @@
         "published": "2026-11-24T08:00:00+00:00"
       },
       {
-        "title": "Estudante de Palmas ganha título mundial de jiu-jitsu em São Paulo",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHBKV1BOa19zYm53dFZkSXBBeFZCUUlDWmZtcERUZVlLbklGNktUT05xamx4YzV2X2dGZ2pVQm8yVVgyTzRud1Nla3RrM3RDZmFydFhFeUlmbU1BOXllRU01bnVuN0hQSm50RHlhYkFPZFpvaWl5UUZRQ2JtZnNId0gxcnc1NTAxSzd6dV9Ba1BoMXNkeGExd3djNjZYcTFOZ2tvdjg2QWxXVWNmTW03TnR5M1FGdFJZMU5SNQ?oc=5",
-        "source": "Jornal Opção | Tocantins",
-        "published": "2026-12-08T20:06:00+00:00"
-      },
-      {
         "title": "Seis atletas de Nova Mutum buscam título mundial de jiu-jitsu em São Paulo",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbTBrUmM5STY4NGdUZDlHYW9aOW9QR2NZdERscDhhWDl3Tm1Rd1RvSUNiZW50T29WYlVBWThLazVBakxHTkhJNnRMQzJ1MER5MnFRQlA5R0JzcjZpSUJNNGlhQWZteVR5TUlnRkpqRllCb3d6Y2VHTlJMODJjWFRpZlhoR1JFdTdfUVQxcFBUS1Fldy0tc2dkUVNXcEpmVTF3OHlxSXRLbUdneWE1?oc=5",
         "source": "MT Esporte",
         "published": "2026-11-22T08:00:00+00:00"
       },
       {
-        "title": "Instituto Mais Futuro apoia atleta no Europeu de jiu-jitsu",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVQtRFI0UWh1WDV2WGkyQ203d3RBaUc5R2EyY1dHcFkwTndRS0s3X2w4N2gtQW42YWhZeXhCOTl1Qkd1ZUJkQUwzZG9ad094cEdZaFUxeFNBRFZnMUhHQWpWSGdVVUpEOW1nR2ExZS16cUZtSmNMYnRlaDlDcDJkUmJxaEdWaTRiQnpBbUh3ZjJxWGdFZHdvUFMxT3ZtMjZsT3pQQUE3U3ZrQ2kxeXln?oc=5",
-        "source": "O Repórter Regional",
-        "published": "2026-12-07T16:59:47+00:00"
+        "title": "Jiu-Jitsu Esportivo: Equipe MT Kids conquista o 3º lugar geral no campeonato mundial",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWxiVzVDcnhmQlQ3S2VzaHFOOVJIeFlReVRYMzlOdDVtS1Jab3gtdEFVOGwwdW52Ml9CMnQ1c0ZlNjhsNFIyRl9xOWVvcWNWY3dPX1BQMTlud1BtZ0xvbHlWUDdlUVdSVzRnNEY0dDNSdXdDVHpfY2NFSDVuRm04LVdIeUNRUGJtam9Vb0g1OFo4cGtpUzlJTTVFMk1FVVRVMEo4aEg4Nk5CNUZ5eWFVNC1YcWR2TTdoNzhRNkVHT1hVR042a2drN3JDVQ?oc=5",
+        "source": "A Tribuna MT",
+        "published": "2026-12-09T04:32:43+00:00"
       },
       {
-        "title": "Atletas do Espaço Elo Lutas conquistam títulos mundiais de Jiu-Jitsu em São Paulo",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0tlTXdhR2FhVFA0SUIxaGFfSGNhd1A1ZmVBLWR0NXVZanlvZHd4UGgtNWdXeDZORlRYYTludTJTV0RST3JvcGhVcFRncVZ2LWtpdVcxWTJILXgtVUQzYnhpS2ExZnBnaE5xMGZkUzV3M2VoMldSQlpQR2ZwYUhxTmNneGswQ0JwNmNZTGVfM2pxNjBEYWJCU21ha2E2LURkd3BDNkZiZFd1UTdOS2RnblBoUjZWSUg0VHdxTUMxQmo?oc=5",
-        "source": "Acontece Botucatu",
-        "published": "2026-11-30T17:11:11+00:00"
+        "title": "Programa Diego Resende Conecta garante ida da atleta saltense Mariana Magalhães ao Mundial de Jiu-Jitsu em Las Vegas",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa3JKZTlLNTZTQWZ6aGNobW1qeG9JUUlEZmdTWFVjb1pmMFl4R1JCM2ZsNGNGRmFocGJUWWJBd29scWZaa19VR3hQLUF6aWdnOTViOER5VllMdkYwZkxuaU11Vzh1YWUtQmN3R09UUXFlbkxrYWpiTjEzbHE2QXFXTlhrTHY4dlNnOTg0S05kWW8yYmNoNHFMcTU5V083eWQ5V25fUllMdjJpRnVxQ2lESXhqMkU4ZjB5NGJWZjRRNVNleVB1b3FEOUNfUWhoU3lqYzhKT3ZGSXF1RFhPcW5YX3hkLUM?oc=5",
+        "source": "Jornal Taperá",
+        "published": "2026-12-08T19:02:07+00:00"
       },
       {
         "title": "YURI GABRIEL ARRUDA - Atleta de Tangará conquista título mundial de Jiu-Jitsu em São Paulo",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWk84eDVqOFBIaUFoVjhoRG5xX2lGSEpTSzh2TEYzNHdQSTZFNk1IMzBxc1lQQ19ONlFMLWUxZE1fUjlxRXh4djhBTHI3cXVhdjhxbURTMUc4bGhwd2NyRUQ0X1JKdWtEWERfT1BGYWhxdG13ZVpuRThmV3pOVzB0UGYyb0c4Y0VCeERKcU5XYlF3dGd1cy1WODZlTGl1VVZOZVRrbVZwZXdLQQ?oc=5",
         "source": "Diário da Serra",
         "published": "2026-12-03T09:00:00+00:00"
+      },
+      {
+        "title": "Menino que ficava pelos cantos da academia conquista o mundo do jiu-jitsu aos 11 anos",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHpLOFdOZl82Q2NVXzlDZ2xLRUZDYUlSSE1KN2NVVndZVHZOcHJBUHZnYWxZSjRTdElldzhOek5TcHZCdXFCR0pVaFBLejlCajFFVTEyTlpjRnpvUjV5TXJsN3FLSzdrZmhOVlU1TDlaekxoUjNkek5RLVk4OG5GZmJHZEVFRVJTS2dDZ25iakctLXFOSlFyOWtLbWpPaHFfVGw0dElGVmFwejJYYmRIM0IzdEE1RU42SlpTaQ?oc=5",
+        "source": "Primeira Página",
+        "published": "2026-12-07T13:55:41+00:00"
       }
     ]
   }
